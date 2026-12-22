@@ -1,0 +1,21 @@
+export const abkuerzungen = [
+['ACS','Akutes Koronarsyndrom: Herzinfarkt und instabile Angina pectoris'],['AED','Automatisierter externer Defibrillator'],['ALS','Advanced Life Support, erweiterte Reanimationsmaßnahmen'],
+['ÄLRD','Ärztliche Leitung Rettungsdienst'],['ASB','Arbeiter-Samariter-Bund'],['BBK','Bundesamt für Bevölkerungsschutz und Katastrophenhilfe'],['BHKG','Gesetz über Brandschutz, Hilfeleistung und Katastrophenschutz in NRW'],['BHP','Behandlungsplatz'],
+['BLS','Basic Life Support, Basismaßnahmen der Reanimation'],['BOS','Behörden und Organisationen mit Sicherheitsaufgaben'],['BTP','Betreuungsplatz'],['BZ','Blutzucker'],['CBRN','Chemisch, biologisch, radiologisch, nuklear'],['COPD','Chronisch obstruktive Lungenerkrankung'],
+['CRM','Crew Resource Management, Regeln für sichere Teamarbeit'],['DKA','Diabetische Ketoazidose'],['DMO','Direct Mode Operation, Funk von Gerät zu Gerät'],['DMS','Durchblutung, Motorik, Sensibilität'],['DLRG','Deutsche Lebens-Rettungs-Gesellschaft'],['EE','Einsatzeinheit'],
+['EKG','Elektrokardiogramm'],['ERC','European Resuscitation Council'],['etCO2','CO2 am Ende der Ausatmung, gemessen per Kapnografie'],['GCS','Glasgow Coma Scale, 3 bis 15 Punkte'],['GRC','Deutscher Rat für Wiederbelebung (German Resuscitation Council)'],['GW-San','Gerätewagen Sanitätsdienst'],
+['HWS','Halswirbelsäule'],['i.m.','intramuskulär, in den Muskel'],['i.o.','intraossär, in den Knochen'],['i.v.','intravenös, in die Vene'],['ITW','Intensivtransportwagen'],['JUH','Johanniter-Unfall-Hilfe'],['KatS','Katastrophenschutz'],['KOF','Körperoberfläche'],['KTW','Krankentransportwagen'],
+['LNA','Leitende Notärztin, Leitender Notarzt'],['MANV','Massenanfall von Verletzten oder Erkrankten'],['MHD','Malteser Hilfsdienst'],['MTF','Medizinische Task Force des Bundes'],['MTW','Mannschaftstransportwagen'],['NEF','Notarzteinsatzfahrzeug'],['NotSan','Notfallsanitäterin, Notfallsanitäter'],
+['OrgL','Organisatorische Leitung Rettungsdienst'],['PEA','Pulslose elektrische Aktivität'],['PSA','Persönliche Schutzausrüstung'],['PSNV','Psychosoziale Notfallversorgung'],['pVT','Pulslose ventrikuläre Tachykardie'],['RH','Rettungshelferin, Rettungshelfer'],['ROSC','Return of spontaneous circulation, eigener Kreislauf kehrt zurück'],
+['RR','Blutdruck, nach Riva-Rocci'],['RS','Rettungssanitäterin, Rettungssanitäter'],['RTH','Rettungstransporthubschrauber'],['RTW','Rettungswagen'],['SHT','Schädel-Hirn-Trauma'],['SK','Sichtungskategorie'],['SpO2','Sauerstoffsättigung, gemessen per Pulsoxymeter'],['STEMI','Herzinfarkt mit ST-Hebung im EKG'],
+['TETRA','Funkstandard des BOS-Digitalfunks'],['THW','Technisches Hilfswerk'],['TIA','Transitorische ischämische Attacke'],['TMO','Trunked Mode Operation, Funk über das Netz'],['UE','Unterrichtseinheit, 45 Minuten'],['UHS','Unfallhilfsstelle'],['VF','Kammerflimmern (ventricular fibrillation)'],['VU','Verkehrsunfall'],['ZSKG','Zivilschutz- und Katastrophenhilfegesetz'],
+];
+export const quellen = [
+['European Resuscitation Council Guidelines 2025','Reanimation, Kinder, Erste Hilfe, besondere Umstände','https://www.resuscitationjournal.com/article/S0300-9572(25)00282-5/fulltext'],
+['GRC: Kurzfassung der Leitlinien 2025 (deutsch)','Notfall + Rettungsmedizin','https://link.springer.com/article/10.1007/s10049-025-01642-0'],
+['Sichtungs-Konsensus-Konferenzen und Glossar Sichtung','Sichtungskategorien, Vorsichtung','https://link.springer.com/article/10.1007/s10049-025-01547-y'],
+['BBK: Medizinische Task Force','Teileinheiten, Fahrzeuge, Stärke','https://www.bbk.bund.de/DE/Themen/Gesundheitlicher-Bevoelkerungsschutz/Sanitaetsdienst/MTF/Teileinheiten-Leistungen-Fahrzeuge/teileinheiten-leistungen-fahrzeuge_node.html'],
+['Ausbildungs- und Prüfungsverordnung Rettungssanitäter NRW','Umfang und Prüfung, Fassung von 2022','https://recht.nrw.de/lrgv/rechtsverordnung/04052022-ausbildungs-und-pruefungsverordnung-fuer-rettungssanitaeterinnen-und/'],
+['Malteser: Einstieg im Katastrophenschutz (Stuttgart)','Ausbildungsstufen im Ehrenamt','https://www.malteser.de/standorte/stuttgart/katastrophenschutz/dein-einstieg-bei-uns.html'],
+['Malteser Bildungszentrum Rheinland','Lehrgänge Rettungsdienst und Katastrophenschutz','https://www.malteser-bildungszentrum-rheinland.de/hauptmenue/rettungsdienst/ausbildung.html'],
+];

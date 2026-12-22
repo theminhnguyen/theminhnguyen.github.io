@@ -53,6 +53,11 @@ jobs:
           echo "── Ergebnis ──"
           grep -rhoE "(css|js)/[a-z0-9-]+\.(css|js)\?v=[a-f0-9]+" --include='*.html' . | sort | uniq -c
 
+      # Nach allen Änderungen an Dateien: Prüfsumme und Dateiliste für den
+      # Offline-Speicher, damit installierte Apps neue Fassungen bemerken.
+      - name: Lagebild – Offline-Speicher aktualisieren
+        run: node tools/build-lagebild-sw.js
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 

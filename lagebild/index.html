@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Lagebild</title>
+  <meta name="description" content="Lern-App für Sanitätsdienst, Rettungsdienst und Katastrophenschutz. Offline nutzbar." />
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#e6eddd" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0f1c22" media="(prefers-color-scheme: dark)" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Lagebild" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="symbole/symbol.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="symbole/apple-touch-icon.png" />
+  <link rel="preload" href="schrift/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="stil.css" />
+</head>
+<body>
+  <a class="sprung" href="#inhalt">Zum Inhalt springen</a>
+  <nav class="leiste" aria-label="Hauptbereiche"></nav>
+  <main id="inhalt" tabindex="-1"><noscript><p class="huelle">Lagebild braucht JavaScript.</p></noscript></main>
+  <div id="hinweis" role="status" aria-live="polite"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

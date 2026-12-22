@@ -76,6 +76,8 @@ js/legal.js         # Sprachumschaltung für Unterseiten (Warum, Impressum, Date
 produkt/<id>/       # Detailseiten der Lieblingsprojekte (generiert)
 tools/gen-product-pages.js # erzeugt produkt/<id>/index.html aus STORIES
 tools/build-stats.js       # Kennzahlen → stats.json, HTML-Fallbacks, OG-Bild (läuft im Deploy)
+tools/build-lagebild-sw.js # Dateiliste + Prüfsumme für lagebild/sw.js (läuft im Deploy)
+lagebild/           # eigenständige Offline-Lern-App (PWA): Sanitätsdienst, Rettungsdienst, Katastrophenschutz
 ueber-mich/         # kompakter Werdegang (DE/EN), Details auf LinkedIn
 warum/              # Story-Seite „Warum ich selbst baue“ (DE/EN)
 impressum/          # Impressum (DE/EN)
