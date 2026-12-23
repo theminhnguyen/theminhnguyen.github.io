@@ -7,7 +7,7 @@ export const LERNWEGE = {
   alles: ['Alles', ['san', 'kats', 'rd'], 'Der ganze Weg bis zur Vorbereitung auf den Rettungssanitäter.'],
 };
 export const ROLLEN = {
-'malteser-wer': ['san'], 'malteser-bereiche': ['san'], 'malteser-weg': ['san'], 'malteser-alltag': ['san'],
+'malteser-wer': ['san'], 'malteser-bereiche': ['san'], 'malteser-vorort': ['san'], 'malteser-weg': ['san'], 'malteser-alltag': ['san'],
 
 'recht-duerfen': ['san', 'Du wirst an deiner Ausbildung gemessen: Erste Hilfe und Sanitätsausbildung. Im Zweifel nachfordern.', 'Der Maßstab steigt mit der Qualifikation. Medikamente und Zugänge bereitest du vor, andere entscheiden.'],
 'recht-schweigen': ['san', 'Einsatzprotokoll der Organisation. Vorsicht bei Kollegen und Bekannten auf dem Fest, die fragen.', 'Rettungsdienstprotokoll, oft digital. Es geht mit in die Klinik und wird Teil der Behandlung.'],

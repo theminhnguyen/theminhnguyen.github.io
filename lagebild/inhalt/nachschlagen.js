@@ -32,6 +32,10 @@ mtf: ['BBK: Medizinische Task Force', 'Teileinheiten, Fahrzeuge, Stärke. Im Ori
 bbk: ['BBK: Vorsorgen für Krisen und Katastrophen', 'Vorrat, Sirenen, Warnung. Im Original gelesen', 'https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile'],
 rettg: ['Rettungsgesetz NRW', 'Aufgaben und Träger des Rettungsdienstes. Nur über Suchauszüge geprüft', 'https://recht.nrw.de/lrgv/gesetz/01012016-gesetz-ueber-den-rettungsdienst-sowie-die-notfallrettung-und-den/'],
 bonn: ['Feuerwehr Bonn: Sanitätsdienst bei Veranstaltungen', 'Vorgaben einer Stadt in NRW, Abgrenzung zum Rettungsdienst. Nur über Suchauszüge geprüft', 'https://www.bonn.de/medien-global/amt-37/260910_Sanitaetsdienst-bei-Veranstaltungen_Freigabeversion.pdf'],
+dorm: ['Stadt Dormagen: Hilfsorganisationen', 'Vorstellung der Malteser Dormagen. Im Original gelesen', 'https://www.dormagen.de/hilfsorganisationen'],
+dormm: ['Malteser in Dormagen: Dienstleistungen', 'Angebote und Kontakt. Im Original gelesen', 'https://www.malteser.de/standorte/dormagen/dienstleistungen.html'],
+dormfw: ['Feuerwehr Dormagen: Rettungsdienst', 'Wachen, Fahrzeuge, Besetzung. Im Original gelesen', 'https://feuerwehr.dormagen.de/rettungsdienst'],
+dormk: ['S+K Verlag: Krankentransport in Dormagen', 'Meldung vom November 2025. Im Original gelesen', 'https://www.skverlag.de/news/detail/malteser-gewinnen-ausschreibung-fuer-krankentransport-in-dormagen-7925'],
 malt: ['Malteser: Einstieg im Katastrophenschutz (Stuttgart)', 'Ausbildungsstufen im Ehrenamt', 'https://www.malteser.de/standorte/stuttgart/katastrophenschutz/dein-einstieg-bei-uns.html'],
 mbz: ['Malteser Bildungszentrum Rheinland', 'Lehrgänge Rettungsdienst und Katastrophenschutz', 'https://www.malteser-bildungszentrum-rheinland.de/hauptmenue/rettungsdienst/ausbildung.html'],
 };

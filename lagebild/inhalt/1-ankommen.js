@@ -74,7 +74,7 @@ xABCDE, Wiederbelebung, Hygiene, Schweigepflicht, Übergabe und Teamarbeit. Alle
 
 ?? Auf dem Fest stand ein Rettungswagen der Malteser. War das Rettungsdienst? :: Nicht unbedingt. Bei größeren Veranstaltungen gehören Kranken- oder Rettungswagen zum Sanitätsdienst vor Ort. Die Besatzung braucht dann trotzdem eine Ausbildung aus dem Rettungsdienst. Ob und wohin transportiert wird, geschieht in Absprache mit der Leitstelle.
 
-?? Kann ich ehrenamtlich im Rettungsdienst mitfahren? :: Mancherorts ja, etwa zur Verstärkung oder als dritte Person im Praktikum. Für einen festen Platz auf dem Rettungswagen brauchst du in der Regel mindestens den Rettungssanitäter. Ob deine Gliederung das anbietet, ist sehr verschieden. Frag direkt danach.
+?? Kann ich ehrenamtlich im Rettungsdienst mitfahren? :: Mancherorts ja, etwa zur Verstärkung oder als dritte Person im Praktikum. Für einen festen Platz auf dem Rettungswagen brauchst du in der Regel mindestens den Rettungssanitäter. Ob eine Gliederung das anbietet, ist sehr verschieden. In Dormagen gibt es diese Möglichkeit, mehr dazu in der nächsten Lektion.
 
 ?? Warum heißt es im Katastrophenschutz auch Sanitätsdienst? :: Dort ist damit eine Einheit gemeint, die bei vielen Verletzten Behandlungsplätze aufbaut. Die Menschen sind oft dieselben wie bei Veranstaltungen, der Auftrag kommt aber von Kreis, Land oder Bund.
 
@@ -91,6 +91,60 @@ Unter dem Titel jeder Fachlektion steht, was das Thema im Sanitätsdienst bedeut
       ['Sanitätsdienst und Rettungsdienst in je vier Worten', 'Sanitätsdienst: da sein, erkennen, erstversorgen, übergeben. Rettungsdienst: gerufen werden, anfahren, behandeln, transportieren.'],
       ['Wer beauftragt Sanitätsdienst und Rettungsdienst?', 'Sanitätsdienst: der Veranstalter. Rettungsdienst: Kreis oder kreisfreie Stadt als gesetzliche Aufgabe.'],
       ['Welche Ausbildung für welchen Bereich?', 'Sanitätsdienst: Einsatzsanitäter, meist 80 UE. Rettungsdienst: Rettungssanitäter, mindestens 520 Stunden.'],
+    ],
+  },
+  {
+    id: 'malteser-vorort', titel: 'Vor Ort: Dormagen und Zons', min: 5,
+    text: `
+Die Malteser in Dormagen gibt es seit 1968. Ihre Dienststelle liegt seit 1974 in der **Zonser Altstadt**. Die Gruppe hat rund 50 Mitglieder und arbeitet rein ehrenamtlich.
+
+## Was die Gruppe macht
+- **Sanitätsdienst** auf Stadtfesten, Kulturveranstaltungen und Sportevents, meist am Wochenende, auch im nahen Umkreis
+- **Katastrophenschutz**: Sanitätsdienst, Betreuung, Technik, Verpflegung, Führung
+- **Rettungsdienst**: ehrenamtliche Unterstützung der Stadt am Wochenende
+- **Erste-Hilfe-Kurse** und Schulsanitätsdienst am Norbert-Gymnasium in Knechtsteden
+- **Jugendarbeit** und Aufgaben im Hintergrund: Material, Fahrzeuge, Funk, Verwaltung, IT
+
+In den regelmäßigen Gruppenstunden geht es um Austausch, Fortbildung und Materialpflege. Die Ausbildung ist nach eigenen Angaben kostenlos.
+
+## Sanitätsdienst und Rettungsdienst in Dormagen
+| | Sanitätsdienst | Rettungsdienst |
+| Zuständig | der Veranstalter | Stadt mit ihrer Feuerwehr |
+| Malteser | eigener Dienst | helfen im Ehrenamt mit |
+| Wann | bei Festen und Sport | am Wochenende, auch Silvester und Karneval |
+| Wo | direkt am Fest | Wache Kieler Straße |
+| Für wen | von Erster Hilfe aufwärts | mit eigener Ausbildung dafür |
+
+Am Wochenende besetzen die Ehrenamtlichen regelmäßig einen **städtischen** Rettungswagen. Bei großen oder langen Einsätzen kommt ihr eigener dazu.
+
+Der Einstieg über den Sanitätsdienst ist hier also keine Sackgasse. Wer sich weiter ausbilden lässt, kann in derselben Gruppe auch im Rettungsdienst mitarbeiten.
+
+?? Wie oft fahren die Ehrenamtlichen den Rettungswagen? :: Die Feuerwehr schreibt: alle zwei Wochen samstags. Die Malteser schreiben: am Wochenende regelmäßig. Frag nach dem aktuellen Plan.
+
+?? In Zons steht auch ein Krankenwagen. Was hat es damit auf sich? :: Die Stadt hat den Krankentransport ab 2026 an die Malteser vergeben. Laut Fachpresse startete der Krankentransportwagen am 2. Januar 2026 in Zons und fährt wochentags von 7 bis 17 Uhr. Das ist Krankentransport im Auftrag der Stadt, kein Sanitätsdienst. Ob auch Ehrenamtliche mitfahren, steht dort nicht.
+
+?? Warum die Kieler Straße und nicht Zons? :: Bis zur Jahrtausendwende rückte der Rettungswagen der Malteser am Wochenende aus der Zonser Altstadt aus. Seitdem arbeiten sie mit der Feuerwehr zusammen und fahren von der Hauptwache.
+
+## Was hier besonders wichtig ist
+- **Feste in der Altstadt**: enge Wege, viele Menschen. Kläre Zufahrt und Treffpunkt, bevor es voll wird.
+- **Rhein und Badeseen**: Strömung und kaltes Wasser. Rettung aus dem Wasser macht die DLRG, du bleibst am Ufer.
+- **Chemiestandort**: Abstand, Windrichtung und GAMS-Regel lohnen sich hier besonders.
+
+## So erreichst du sie
+Malteser Hilfsdienst Dormagen, Rheinstraße 20a, 41541 Dormagen
+Telefon 02133 44304
+E-Mail info.dormagen@malteser.org
+
+Tag und Uhrzeit der Gruppenstunde stehen nicht auf den gelesenen Webseiten. Frag danach und ob du einmal zuschauen darfst.
+
+!! In Dormagen kannst du mit dem Sanitätsdienst anfangen und später in derselben Gruppe in den Rettungsdienst hineinwachsen.`,
+    fragen: [
+      ['Wer führt den Rettungsdienst in Dormagen durch?', ['Die Stadt mit ihrer Feuerwehr'], ['Die Malteser allein', 'Der Veranstalter', 'Die DLRG'], 'Die Malteser unterstützen mit ehrenamtlichen Kräften und besetzen am Wochenende regelmäßig einen städtischen Rettungswagen.'],
+      ['Was gehört zu den Aufgaben der Dormagener Malteser?', ['Sanitätsdienst bei Veranstaltungen', 'Katastrophenschutz'], ['Brandbekämpfung', 'Wasserrettung am Straberger See'], 'Für Brände ist die Feuerwehr da, für die Wasserrettung die DLRG.'],
+    ],
+    karten: [
+      ['Wo sitzt die Dienststelle der Malteser Dormagen?', 'In der Zonser Altstadt, Rheinstraße 20a.'],
+      ['Wo fahren die Malteser in Dormagen ehrenamtlich Rettungswagen?', 'Am Wochenende auf einem städtischen Rettungswagen, von der Feuer- und Rettungswache Kieler Straße.'],
     ],
   },
   {
