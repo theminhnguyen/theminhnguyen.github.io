@@ -1,6 +1,6 @@
 export default [
 {
-  id: 'sanitaetsdienst', titel: 'Sanitätsdienst', kurz: 'Vom Dienstplan bis zum Abbau: so läuft eine Veranstaltung',
+  id: 'sanitaetsdienst', titel: 'Sanitätsdienst', kurz: 'Vom Dienstplan bis zum Abbau, mit Gerätecheck und Tragen',
   lektionen: [
   {
     id: 'san-ablauf', titel: 'Ein Dienst von Anfang bis Ende', min: 7,
@@ -39,96 +39,6 @@ Sinnvoll nach ABCDE gepackt: Absaugung, Beatmungsbeutel und Tuben; Sauerstoff un
     karten: [
       ['UHS', 'Unfallhilfsstelle: feste Anlaufstelle des Sanitätsdienstes.'],
       ['Wozu dient das Maurer-Schema?', 'Rechenhilfe für die Zahl der Sanitätskräfte bei Veranstaltungen.'],
-    ],
-  },
-  {
-    id: 'san-klein', titel: 'Kleine Fälle, gute Entscheidungen', min: 6,
-    text: `
-Die meisten Hilfeleistungen sind klein. Die Kunst liegt darin, den einen gefährlichen Fall darunter zu erkennen.
-
-## Häufig und wie du damit umgehst
-| Problem | Vorgehen | Aufpassen bei |
-| Blase am Fuß | geschlossen lassen, polstern | Diabetes, Entzündung |
-| Schnittwunde | spülen, abdecken, Tetanus fragen | klaffend, tief, Taubheit |
-| Nasenbluten | nach vorn beugen, Nasenflügel 10 Minuten zudrücken | Blutverdünner, über 20 Minuten |
-| Wespenstich | kühlen, Stachel entfernen | Mund, Rachen, Allergie |
-| Kreislaufschwäche | hinlegen, Beine hoch, trinken | Brustschmerz, Belastung, Alter |
-| Umgeknickt | PECH, DMS | kann nicht 4 Schritte gehen |
-| Zecke | gerade herausziehen, Datum notieren | wandernde Rötung |
-
-Ein geschlossener Stich im Rachen kann den Atemweg zuschwellen lassen: Eis lutschen lassen, Notruf.
-
-## Medikamente
-Im Sanitätsdienst werden in der Regel **keine Medikamente** abgegeben, auch keine Kopfschmerztablette. Du kennst Allergien und Wechselwirkungen nicht, und es ist rechtlich heikel. Eigene Medikamente darf die Person selbst nehmen.
-
-## Wann in die Klinik?
-Frage dich:
-- Gibt es ein Problem bei ABCDE?
-- Passt die Geschichte zu etwas Gefährlichem?
-- Wird es schlechter statt besser?
-- Ist die Person zu Hause sicher, und ist jemand dabei?
-
-Bist du unsicher, ist die Antwort Rettungsdienst oder ärztliche Abklärung. Sag klar, wann die Person wiederkommen oder 112 rufen soll.
-
-?? Was sind Red Flags? :: Warnzeichen, die eine harmlose Erklärung unwahrscheinlich machen. Beispiele beim Kopfschmerz: schlagartig wie nie zuvor (Hirnblutung), Fieber mit Nackensteife (Meningitis), neurologische Ausfälle, nach Sturz mit Blutverdünnern. Beim Rückenschmerz: Taubheit im Reithosenbereich oder Probleme beim Wasserlassen. Diese Listen zu kennen macht den Unterschied zwischen Pflaster und Lebensrettung.
-
-!! Freundlichkeit ist Teil der Behandlung. Für dich ist es die zwanzigste Blase, für die andere Person der Moment, in dem sich jemand kümmert.`,
-    fragen: [
-      ['Wie behandelst du Nasenbluten?', ['Kopf nach vorn, Nasenflügel 10 Minuten zudrücken'], ['Kopf in den Nacken', 'Watte tief einführen', 'Flach hinlegen'], 'Im Nacken läuft das Blut in den Magen, Erbrechen folgt.'],
-      ['Eine Besucherin möchte eine Kopfschmerztablette. Was ist üblich?', ['Keine Abgabe, stattdessen nach Warnzeichen fragen'], ['Eine Tablette geben und nicht dokumentieren', 'Zwei Tabletten geben', 'Sie ohne Gespräch wegschicken'], 'Medikamentenabgabe gehört in der Regel nicht zum Sanitätsdienst. Nachfragen lohnt sich immer.'],
-      ['Welcher Kopfschmerz ist ein Alarmzeichen?', ['Schlagartig, der stärkste des Lebens'], ['Drückend nach zu wenig Schlaf', 'Leicht nach einem lauten Konzert', 'Bekannte Migräne wie immer'], 'Der Donnerschlagkopfschmerz ist typisch für eine Hirnblutung.'],
-    ],
-    karten: [
-      ['Nasenbluten', 'Kopf nach vorn, Nasenflügel mindestens 10 Minuten zudrücken, Nacken kühlen möglich.'],
-      ['Red Flags beim Kopfschmerz', 'Schlagartig, Fieber mit Nackensteife, Ausfälle, nach Trauma oder mit Blutverdünnern.'],
-    ],
-  },
-  ],
-},
-{
-  id: 'rettungsdienst', titel: 'Rettungsdienst', kurz: 'Leitstelle, Fahrzeuge, Assistenz und Transport',
-  lektionen: [
-  {
-    id: 'rd-system', titel: 'Leitstelle, Fahrzeuge, Rollen', min: 7,
-    text: `
-## Was nach 112 passiert
-Die Leitstelle fragt strukturiert ab, legt ein **Einsatzstichwort** fest, alarmiert nach der Alarm- und Ausrückeordnung und leitet bei Bedarf telefonisch zur Reanimation an. Rettungsdienst ist Ländersache. Träger sind Kreise und kreisfreie Städte. Die **Hilfsfrist** gibt vor, wie schnell Hilfe eintreffen soll, je nach Land meist 8 bis 15 Minuten.
-
-## Fahrzeuge
-| Kürzel | Name | Besatzung (typisch) | Aufgabe |
-| KTW | Krankentransportwagen | Rettungssanitäter und Rettungshelfer | Transport ohne akute Lebensgefahr |
-| RTW | Rettungswagen | Notfallsanitäter und Rettungssanitäter | Notfallrettung |
-| NEF | Notarzteinsatzfahrzeug | Notärztin oder Notarzt mit Notfallsanitäter | bringt ärztliche Hilfe zum RTW |
-| RTH | Rettungshubschrauber | Pilot, HEMS TC, Notarzt | schneller Zubringer, Transport |
-| ITW | Intensivtransportwagen | Intensivmedizinisches Team | Verlegung Schwerkranker |
-
-RTW und NEF fahren getrennt und treffen sich am Einsatzort: das **Rendezvous-System**. Vielerorts gibt es zusätzlich den Telenotarzt, der per Video und Datenübertragung unterstützt.
-
-## Deine Rolle als Rettungssanitäter
-- Fahren, auch mit Sonderrechten
-- Assistieren: EKG kleben, Infusion vorbereiten, Medikamente anreichen
-- Auf dem KTW eigenverantwortlich betreuen
-- Fahrzeug prüfen, auffüllen, desinfizieren
-
-## Sonderrechte und Wegerecht
-| | § 35 StVO Sonderrechte | § 38 StVO Wegerecht |
-| Bedeutung | Man darf von Verkehrsregeln abweichen | Andere müssen freie Bahn schaffen |
-| Voraussetzung | höchste Eile, um Leben zu retten oder schwere gesundheitliche Schäden abzuwenden | dasselbe, zusätzlich **Blaulicht und Martinshorn zusammen** |
-
-Beides entbindet nicht von Rücksicht. Bei Rot in die Kreuzung nur im Schritttempo und wenn alle dich wahrgenommen haben. Das Unfallrisiko auf Einsatzfahrten ist um ein Vielfaches erhöht.
-
-?? Gelten Sonderrechte auch im Privatauto zur Unterkunft? :: Das ist umstritten und hängt vom Land und der Organisation ab. Selbst wenn sie im Einzelfall anerkannt werden, bist du ohne Blaulicht für andere nicht erkennbar und trägst das volle Risiko. Halte dich an die Verkehrsregeln.
-
-!! Wer nicht ankommt, hilft nicht. Sicherheit geht vor Geschwindigkeit.`,
-    fragen: [
-      ['Wann hast du Wegerecht nach § 38 StVO?', ['Mit Blaulicht und Martinshorn zusammen'], ['Mit Blaulicht allein', 'Mit Warnblinker', 'Immer im Rettungswagen'], 'Erst die Kombination verpflichtet andere, freie Bahn zu schaffen.'],
-      ['Was bedeutet Rendezvous-System?', ['Rettungswagen und Notarzt fahren getrennt zum Einsatzort'], ['Zwei Rettungswagen fahren immer gemeinsam', 'Der Patient fährt dem Notarzt entgegen', 'Übergabe erfolgt immer auf Parkplätzen'], 'So kann der Notarzt nach der Versorgung wieder frei werden, wenn er nicht begleiten muss.'],
-      ['Wer besetzt typischerweise den Rettungswagen?', ['Notfallsanitäter und Rettungssanitäter'], ['Zwei Rettungshelfer', 'Notarzt und Pilot', 'Einsatzsanitäter allein'], 'Die genaue Mindestqualifikation regelt das Landesrecht.'],
-    ],
-    karten: [
-      ['§ 35 oder § 38 StVO?', '§ 35: Sonderrechte, selbst abweichen. § 38: Wegerecht, andere müssen Platz machen, nur mit Blaulicht und Martinshorn.'],
-      ['NEF', 'Notarzteinsatzfahrzeug. Bringt den Notarzt, transportiert keine Patienten.'],
-      ['Hilfsfrist', 'Vorgabe, in welcher Zeit Hilfe eintreffen soll. Je nach Land meist 8 bis 15 Minuten.'],
     ],
   },
   {
@@ -184,6 +94,145 @@ Das Symbol mit der **durchgestrichenen 2** bedeutet: nicht wiederverwenden. Mehr
       ['Voraussetzungen, um ein Gerät zu benutzen', 'Ausbildung oder Erfahrung, Einweisung, Funktionsprüfung vor der Anwendung.'],
       ['STK und MTK', 'Sicherheitstechnische und messtechnische Kontrolle.'],
       ['Defektes Gerät: drei Schritte', 'Aus dem Einsatz nehmen und kennzeichnen, melden, aufschreiben.'],
+    ],
+  },
+  {
+    id: 'rd-transport', titel: 'Heben, tragen, transportieren', min: 6,
+    text: `
+## Dein Rücken
+Rückenschäden beenden mehr Laufbahnen im Rettungsdienst als dramatische Unfälle.
+- Nah heran, Füße schulterbreit, Last nah am Körper
+- Aus den Beinen heben, Rücken gerade, nicht verdrehen
+- Eine Person gibt Kommandos: „Achtung, hebt an – hebt!“
+- Früh Tragehilfe anfordern, auch über die Feuerwehr
+
+## Transporthilfen
+| Gerät | Geeignet für |
+| Tragestuhl | wache Personen, enge Treppen |
+| Tragetuch | kurze Strecken, sehr enge Räume |
+| Schaufeltrage | Verletzte ohne viel Bewegung aufnehmen |
+| Vakuummatratze | Ruhigstellung des ganzen Körpers |
+| Spineboard | Rettung aus Gefahr oder Fahrzeug, nicht für lange Transporte |
+| Fahrtrage | Standard im Fahrzeug |
+
+Auf Treppen geht es mit den Füßen voran abwärts und mit dem Kopf voran aufwärts, damit der Kopf nicht tiefer liegt.
+
+## Lagerung nach Problem
+| Problem | Lagerung |
+| Atemnot, Herz | Oberkörper hoch |
+| Schock durch Volumenmangel | flach, Beine erhöht |
+| Schädel-Hirn-Trauma, stabil | 30 Grad Oberkörper hoch, Kopf gerade |
+| Bewusstlos mit normaler Atmung | Seitenlage, nach Unfall Rückenlage mit Esmarch-Handgriff |
+| Hochschwanger | linke Seite |
+| Bauchschmerz | Knie angewinkelt |
+| Verletzung an Brustkorb, wach | oft auf der verletzten Seite angenehmer |
+
+?? Rettung bei akuter Gefahr: Was ist der Rautek-Griff? :: Von hinten unter den Achseln hindurchgreifen, einen Unterarm der Person quer vor ihrem Bauch mit beiden Händen fassen und sie rückwärts ziehen. Er dient nur dazu, jemanden schnell aus unmittelbarer Gefahr zu holen. Für Verletzte mit möglicher Wirbelsäulenverletzung ist er sonst zu grob.
+
+## Während der Fahrt
+Immer angeschnallt, auch die Patientin oder der Patient mit allen Gurten einschließlich Schultergurten. Lose Geräte sichern: Ein Monitor mit 8 kg wird beim Aufprall zum Geschoss. Vitalwerte weiter erheben, reden, Veränderungen melden.
+
+## Zielklinik
+Nächste **geeignete** Klinik, nicht einfach die nächste: Herzkatheter, Stroke Unit, Traumazentrum, Kinderklinik. Bei kritischen Personen kündigt ihr euch an, damit das Team im Schockraum bereitsteht.
+
+!! Transport ist Therapie, wenn die Lösung nur in der Klinik liegt. Bei innerer Blutung ist jede Minute am Einsatzort eine verlorene.`,
+    fragen: [
+      ['Wie wird jemand auf der Trage die Treppe hinuntergetragen?', ['Füße voran'], ['Kopf voran', 'Seitlich', 'Spielt keine Rolle'], 'So bleibt der Kopf höher als die Beine und die Person sieht, wohin es geht.'],
+      ['Welche Klinik ist das richtige Ziel?', ['Die nächste geeignete'], ['Immer die nächste', 'Immer die größte', 'Die mit freiem Parkplatz'], 'Ein Schlaganfall in einer Klinik ohne Stroke Unit verliert wertvolle Zeit durch Verlegung.'],
+    ],
+    karten: [
+      ['Wofür ist der Rautek-Griff gedacht?', 'Schnelles Retten aus unmittelbarer Gefahr.'],
+      ['Lagerung Schädel-Hirn-Trauma, stabiler Kreislauf', 'Oberkörper 30 Grad erhöht, Kopf in Mittelstellung.'],
+    ],
+  },
+  {
+    id: 'san-klein', titel: 'Kleine Fälle, gute Entscheidungen', min: 6,
+    text: `
+Die meisten Hilfeleistungen sind klein. Die Kunst liegt darin, den einen gefährlichen Fall darunter zu erkennen.
+
+## Häufig und wie du damit umgehst
+| Problem | Vorgehen | Aufpassen bei |
+| Blase am Fuß | geschlossen lassen, polstern | Diabetes, Entzündung |
+| Schnittwunde | spülen, abdecken, Tetanus fragen | klaffend, tief, Taubheit |
+| Nasenbluten | nach vorn beugen, Nasenflügel 10 Minuten zudrücken | Blutverdünner, über 20 Minuten |
+| Wespenstich | kühlen, Stachel entfernen | Mund, Rachen, Allergie |
+| Kreislaufschwäche | hinlegen, Beine hoch, trinken | Brustschmerz, Belastung, Alter |
+| Umgeknickt | PECH, DMS | kann nicht 4 Schritte gehen |
+| Zecke | gerade herausziehen, Datum notieren | wandernde Rötung |
+
+Ein geschlossener Stich im Rachen kann den Atemweg zuschwellen lassen: Eis lutschen lassen, Notruf.
+
+## Medikamente
+Im Sanitätsdienst werden in der Regel **keine Medikamente** abgegeben, auch keine Kopfschmerztablette. Du kennst Allergien und Wechselwirkungen nicht, und es ist rechtlich heikel. Eigene Medikamente darf die Person selbst nehmen.
+
+## Wann in die Klinik?
+Frage dich:
+- Gibt es ein Problem bei ABCDE?
+- Passt die Geschichte zu etwas Gefährlichem?
+- Wird es schlechter statt besser?
+- Ist die Person zu Hause sicher, und ist jemand dabei?
+
+Bist du unsicher, ist die Antwort Rettungsdienst oder ärztliche Abklärung. Sag klar, wann die Person wiederkommen oder 112 rufen soll.
+
+?? Was sind Red Flags? :: Warnzeichen, die eine harmlose Erklärung unwahrscheinlich machen. Beispiele beim Kopfschmerz: schlagartig wie nie zuvor (Hirnblutung), Fieber mit Nackensteife (Meningitis), neurologische Ausfälle, nach Sturz mit Blutverdünnern. Beim Rückenschmerz: Taubheit im Reithosenbereich oder Probleme beim Wasserlassen. Diese Listen zu kennen macht den Unterschied zwischen Pflaster und Lebensrettung.
+
+!! Freundlichkeit ist Teil der Behandlung. Für dich ist es die zwanzigste Blase, für die andere Person der Moment, in dem sich jemand kümmert.`,
+    fragen: [
+      ['Wie behandelst du Nasenbluten?', ['Kopf nach vorn, Nasenflügel 10 Minuten zudrücken'], ['Kopf in den Nacken', 'Watte tief einführen', 'Flach hinlegen'], 'Im Nacken läuft das Blut in den Magen, Erbrechen folgt.'],
+      ['Eine Besucherin möchte eine Kopfschmerztablette. Was ist üblich?', ['Keine Abgabe, stattdessen nach Warnzeichen fragen'], ['Eine Tablette geben und nicht dokumentieren', 'Zwei Tabletten geben', 'Sie ohne Gespräch wegschicken'], 'Medikamentenabgabe gehört in der Regel nicht zum Sanitätsdienst. Nachfragen lohnt sich immer.'],
+      ['Welcher Kopfschmerz ist ein Alarmzeichen?', ['Schlagartig, der stärkste des Lebens'], ['Drückend nach zu wenig Schlaf', 'Leicht nach einem lauten Konzert', 'Bekannte Migräne wie immer'], 'Der Donnerschlagkopfschmerz ist typisch für eine Hirnblutung.'],
+    ],
+    karten: [
+      ['Nasenbluten', 'Kopf nach vorn, Nasenflügel mindestens 10 Minuten zudrücken, Nacken kühlen möglich.'],
+      ['Red Flags beim Kopfschmerz', 'Schlagartig, Fieber mit Nackensteife, Ausfälle, nach Trauma oder mit Blutverdünnern.'],
+    ],
+  },
+  ],
+},
+{
+  id: 'rettungsdienst', titel: 'Rettungsdienst', kurz: 'Leitstelle, Fahrzeuge und Assistenz: wie es nach dem Sanitätsdienst weitergeht',
+  lektionen: [
+  {
+    id: 'rd-system', titel: 'Leitstelle, Fahrzeuge, Rollen', min: 7,
+    text: `
+## Was nach 112 passiert
+Die Leitstelle fragt strukturiert ab, legt ein **Einsatzstichwort** fest, alarmiert nach der Alarm- und Ausrückeordnung und leitet bei Bedarf telefonisch zur Reanimation an. Rettungsdienst ist Ländersache. Träger sind Kreise und kreisfreie Städte. Die **Hilfsfrist** gibt vor, wie schnell Hilfe eintreffen soll, je nach Land meist 8 bis 15 Minuten.
+
+## Fahrzeuge
+| Kürzel | Name | Besatzung (typisch) | Aufgabe |
+| KTW | Krankentransportwagen | Rettungssanitäter und Rettungshelfer | Transport ohne akute Lebensgefahr |
+| RTW | Rettungswagen | Notfallsanitäter und Rettungssanitäter | Notfallrettung |
+| NEF | Notarzteinsatzfahrzeug | Notärztin oder Notarzt mit Notfallsanitäter | bringt ärztliche Hilfe zum RTW |
+| RTH | Rettungshubschrauber | Pilot, HEMS TC, Notarzt | schneller Zubringer, Transport |
+| ITW | Intensivtransportwagen | Intensivmedizinisches Team | Verlegung Schwerkranker |
+
+RTW und NEF fahren getrennt und treffen sich am Einsatzort: das **Rendezvous-System**. Vielerorts gibt es zusätzlich den Telenotarzt, der per Video und Datenübertragung unterstützt.
+
+## Deine Rolle als Rettungssanitäter
+- Fahren, auch mit Sonderrechten
+- Assistieren: EKG kleben, Infusion vorbereiten, Medikamente anreichen
+- Auf dem KTW eigenverantwortlich betreuen
+- Fahrzeug prüfen, auffüllen, desinfizieren
+
+## Sonderrechte und Wegerecht
+| | § 35 StVO Sonderrechte | § 38 StVO Wegerecht |
+| Bedeutung | Man darf von Verkehrsregeln abweichen | Andere müssen freie Bahn schaffen |
+| Voraussetzung | höchste Eile, um Leben zu retten oder schwere gesundheitliche Schäden abzuwenden | dasselbe, zusätzlich **Blaulicht und Martinshorn zusammen** |
+
+Beides entbindet nicht von Rücksicht. Bei Rot in die Kreuzung nur im Schritttempo und wenn alle dich wahrgenommen haben. Das Unfallrisiko auf Einsatzfahrten ist um ein Vielfaches erhöht.
+
+?? Gelten Sonderrechte auch im Privatauto zur Unterkunft? :: Das ist umstritten und hängt vom Land und der Organisation ab. Selbst wenn sie im Einzelfall anerkannt werden, bist du ohne Blaulicht für andere nicht erkennbar und trägst das volle Risiko. Halte dich an die Verkehrsregeln.
+
+!! Wer nicht ankommt, hilft nicht. Sicherheit geht vor Geschwindigkeit.`,
+    fragen: [
+      ['Wann hast du Wegerecht nach § 38 StVO?', ['Mit Blaulicht und Martinshorn zusammen'], ['Mit Blaulicht allein', 'Mit Warnblinker', 'Immer im Rettungswagen'], 'Erst die Kombination verpflichtet andere, freie Bahn zu schaffen.'],
+      ['Was bedeutet Rendezvous-System?', ['Rettungswagen und Notarzt fahren getrennt zum Einsatzort'], ['Zwei Rettungswagen fahren immer gemeinsam', 'Der Patient fährt dem Notarzt entgegen', 'Übergabe erfolgt immer auf Parkplätzen'], 'So kann der Notarzt nach der Versorgung wieder frei werden, wenn er nicht begleiten muss.'],
+      ['Wer besetzt typischerweise den Rettungswagen?', ['Notfallsanitäter und Rettungssanitäter'], ['Zwei Rettungshelfer', 'Notarzt und Pilot', 'Einsatzsanitäter allein'], 'Die genaue Mindestqualifikation regelt das Landesrecht.'],
+    ],
+    karten: [
+      ['§ 35 oder § 38 StVO?', '§ 35: Sonderrechte, selbst abweichen. § 38: Wegerecht, andere müssen Platz machen, nur mit Blaulicht und Martinshorn.'],
+      ['NEF', 'Notarzteinsatzfahrzeug. Bringt den Notarzt, transportiert keine Patienten.'],
+      ['Hilfsfrist', 'Vorgabe, in welcher Zeit Hilfe eintreffen soll. Je nach Land meist 8 bis 15 Minuten.'],
     ],
   },
   {
@@ -243,55 +292,6 @@ Beim Aufziehen: Ampulle laut vorlesen, Beschriftung zeigen, Spritze **sofort bes
       ['Position V1 und V2', '4. Zwischenrippenraum, rechts und links neben dem Brustbein.'],
       ['Gauge-Regel', 'Je kleiner die Zahl, desto größer die Kanüle. Standard im Rettungsdienst: grün, 18 G.'],
       ['Konzentration berechnen', 'Wirkstoffmenge ÷ Gesamtvolumen.'],
-    ],
-  },
-  {
-    id: 'rd-transport', titel: 'Heben, tragen, transportieren', min: 6,
-    text: `
-## Dein Rücken
-Rückenschäden beenden mehr Laufbahnen im Rettungsdienst als dramatische Unfälle.
-- Nah heran, Füße schulterbreit, Last nah am Körper
-- Aus den Beinen heben, Rücken gerade, nicht verdrehen
-- Eine Person gibt Kommandos: „Achtung, hebt an – hebt!“
-- Früh Tragehilfe anfordern, auch über die Feuerwehr
-
-## Transporthilfen
-| Gerät | Geeignet für |
-| Tragestuhl | wache Personen, enge Treppen |
-| Tragetuch | kurze Strecken, sehr enge Räume |
-| Schaufeltrage | Verletzte ohne viel Bewegung aufnehmen |
-| Vakuummatratze | Ruhigstellung des ganzen Körpers |
-| Spineboard | Rettung aus Gefahr oder Fahrzeug, nicht für lange Transporte |
-| Fahrtrage | Standard im Fahrzeug |
-
-Auf Treppen geht es mit den Füßen voran abwärts und mit dem Kopf voran aufwärts, damit der Kopf nicht tiefer liegt.
-
-## Lagerung nach Problem
-| Problem | Lagerung |
-| Atemnot, Herz | Oberkörper hoch |
-| Schock durch Volumenmangel | flach, Beine erhöht |
-| Schädel-Hirn-Trauma, stabil | 30 Grad Oberkörper hoch, Kopf gerade |
-| Bewusstlos mit normaler Atmung | Seitenlage, nach Unfall Rückenlage mit Esmarch-Handgriff |
-| Hochschwanger | linke Seite |
-| Bauchschmerz | Knie angewinkelt |
-| Verletzung an Brustkorb, wach | oft auf der verletzten Seite angenehmer |
-
-?? Rettung bei akuter Gefahr: Was ist der Rautek-Griff? :: Von hinten unter den Achseln hindurchgreifen, einen Unterarm der Person quer vor ihrem Bauch mit beiden Händen fassen und sie rückwärts ziehen. Er dient nur dazu, jemanden schnell aus unmittelbarer Gefahr zu holen. Für Verletzte mit möglicher Wirbelsäulenverletzung ist er sonst zu grob.
-
-## Während der Fahrt
-Immer angeschnallt, auch die Patientin oder der Patient mit allen Gurten einschließlich Schultergurten. Lose Geräte sichern: Ein Monitor mit 8 kg wird beim Aufprall zum Geschoss. Vitalwerte weiter erheben, reden, Veränderungen melden.
-
-## Zielklinik
-Nächste **geeignete** Klinik, nicht einfach die nächste: Herzkatheter, Stroke Unit, Traumazentrum, Kinderklinik. Bei kritischen Personen kündigt ihr euch an, damit das Team im Schockraum bereitsteht.
-
-!! Transport ist Therapie, wenn die Lösung nur in der Klinik liegt. Bei innerer Blutung ist jede Minute am Einsatzort eine verlorene.`,
-    fragen: [
-      ['Wie wird jemand auf der Trage die Treppe hinuntergetragen?', ['Füße voran'], ['Kopf voran', 'Seitlich', 'Spielt keine Rolle'], 'So bleibt der Kopf höher als die Beine und die Person sieht, wohin es geht.'],
-      ['Welche Klinik ist das richtige Ziel?', ['Die nächste geeignete'], ['Immer die nächste', 'Immer die größte', 'Die mit freiem Parkplatz'], 'Ein Schlaganfall in einer Klinik ohne Stroke Unit verliert wertvolle Zeit durch Verlegung.'],
-    ],
-    karten: [
-      ['Wofür ist der Rautek-Griff gedacht?', 'Schnelles Retten aus unmittelbarer Gefahr.'],
-      ['Lagerung Schädel-Hirn-Trauma, stabiler Kreislauf', 'Oberkörper 30 Grad erhöht, Kopf in Mittelstellung.'],
     ],
   },
   ],

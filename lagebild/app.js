@@ -5,6 +5,7 @@ import m4 from './inhalt/4-einsatz.js';
 import m5 from './inhalt/5-katastrophe.js';
 import FAELLE from './inhalt/faelle.js';
 import { PRUEFSTAND, GRAD, PRUEFDATUM } from './inhalt/pruefstand.js';
+import { ROLLEN, BEREICHE, LERNWEGE } from './inhalt/rollen.js';
 import { abkuerzungen, quellen } from './inhalt/nachschlagen.js';
 import { setzen, zeile, esc } from './text.js';
 import { karteZeichnen, zeichen } from './karte.js';
@@ -17,7 +18,10 @@ const MODULE = [...m1, ...m2, ...m3, ...m4, ...m5];
 const LEKTIONEN = MODULE.flatMap((m) => m.lektionen.map((l) => ({ ...l, modul: m })));
 const lektion = (id) => LEKTIONEN.find((l) => l.id === id);
 const gelesen = (id) => !!stand.gelesen[id];
-const anteil = (m) => m.lektionen.filter((l) => gelesen(l.id)).length / m.lektionen.length;
+const lernweg = () => (Object.hasOwn(LERNWEGE, stand.weg) ? stand.weg : 'san');
+const aufWeg = (l) => LERNWEGE[lernweg()][1].includes(ROLLEN[l.id]?.[0] || 'san');
+const imWeg = (m) => m.lektionen.some(aufWeg);
+const anteil = (m) => { const ls = imWeg(m) ? m.lektionen.filter(aufWeg) : m.lektionen; return ls.filter((l) => gelesen(l.id)).length / ls.length; };
 const FRAGEN = LEKTIONEN.flatMap((l) => l.fragen.map((f) => ({ f, l, key: kennung(l.id, f[0]) })));
 const KARTEN = LEKTIONEN.flatMap((l) => l.karten.map((k) => ({ v: k[0], r: k[1], l, key: kennung(l.id, k[0]) })));
 const offeneKarten = () => KARTEN.filter((k) => gelesen(k.l.id) && faellig(k.key));
@@ -83,19 +87,24 @@ function fragenrunde(el, liste, { fertig, pruefung = false, antworten = [] }) {
 const kopf = (zurueck, name, titel, text = '') => `<header class="kopf">${zurueck != null ? `<a class="zurueck" href="#/${zurueck}">${name}</a>` : ''}<h1 tabindex="-1">${titel}</h1>${text ? `<p class="vorspann">${text}</p>` : ''}</header>`;
 
 function karte() {
-  const n = LEKTIONEN.find((l) => !gelesen(l.id)), da = Object.keys(stand.gelesen).filter(lektion).length, offen = offeneKarten().length;
-  inhalt.innerHTML = `<div class="lage"><div class="blatt">${karteZeichnen(MODULE, anteil)}</div>
+  const weg = LEKTIONEN.filter(aufWeg), n = weg.find((l) => !gelesen(l.id)), da = weg.filter((l) => gelesen(l.id)).length, offen = offeneKarten().length;
+  inhalt.innerHTML = `<div class="lage"><div class="blatt">${karteZeichnen(MODULE, anteil, imWeg)}</div>
     <aside class="bericht"><h1 tabindex="-1">Lagebild</h1>
-      ${da ? `<p>${da} von ${LEKTIONEN.length} Lektionen gelesen.${offen ? ` <a href="#/ueben/karten">${zahl(offen, 'Karte wartet', 'Karten warten')}</a> auf Wiederholung.` : ''}</p>` : `<p>Erst ein Bild der Lage, dann der Entschluss: Hier lernst du, was dich im Ehrenamt bei den Maltesern erwartet, von der ersten Streife bis zur Vorbereitung auf den Rettungssanitäter.</p>`}
-      ${n ? `<a class="weiter" href="#/lektion/${n.id}">${zeichen(n.modul.id, 46)}<span><small>${da ? 'Weiter mit' : 'Beginnen mit'}</small><strong>${n.titel}</strong><small>${n.modul.titel}, ${n.min} Minuten</small></span></a>` : `<a class="weiter" href="#/fuermich">${zeichen('entschluss', 46)}<span><small>Alles gelesen</small><strong>Dein Entschluss</strong><small>Was sagt dein Lagebild?</small></span></a>`}
+      ${da ? `<p>${da} von ${weg.length} Lektionen auf deinem Lernweg gelesen.${offen ? ` <a href="#/ueben/karten">${zahl(offen, 'Karte wartet', 'Karten warten')}</a> auf Wiederholung.` : ''}</p>` : `<p>Erst ein Bild der Lage, dann der Entschluss: Hier lernst du, was dich im Ehrenamt bei den Maltesern erwartet, von der ersten Streife bis zur Vorbereitung auf den Rettungssanitäter.</p>`}
+      ${n ? `<a class="weiter" href="#/lektion/${n.id}">${zeichen(n.modul.id, 46)}<span><small>${da ? 'Weiter mit' : 'Beginnen mit'}</small><strong>${n.titel}</strong><small>${n.modul.titel}, ${n.min} Minuten</small></span></a>` : `<a class="weiter" href="#/fuermich">${zeichen('entschluss', 46)}<span><small>Lernweg geschafft</small><strong>Dein Entschluss</strong><small>Was sagt dein Lagebild?</small></span></a>`}
+      <section class="lernweg"><h2 id="lw">Dein Lernweg</h2><div class="chips" role="group" aria-labelledby="lw">${Object.entries(LERNWEGE).map(([k, [name]]) => `<button type="button" class="chip" data-weg="${k}" aria-pressed="${k === lernweg()}">${name}</button>`).join('')}</div><p class="klein">${zahl(weg.length, 'Lektion', 'Lektionen')}. ${LERNWEGE[lernweg()][2]} <a href="#/lektion/malteser-bereiche">Was ist der Unterschied?</a></p></section>
       <details class="tiefer"><summary>Was diese App ist und was nicht</summary><p>Ein privates Lernprojekt, kein Angebot des Malteser Hilfsdienstes. Sie bereitet vor, ersetzt aber keinen Kurs: Reanimation, Verbände und Teamarbeit lernst du nur mit den Händen. Fachlicher Stand: Leitlinien 2025. Örtliche Vorgaben gehen immer vor. Im Notfall: <a href="tel:112">112</a>.</p></details>
     </aside></div>`;
+  inhalt.querySelector('.lernweg .chips').onclick = (e) => {
+    const b = e.target.closest('[data-weg]'); if (!b) return;
+    stand.weg = b.dataset.weg; sichern(); karte(); inhalt.querySelector(`[data-weg="${stand.weg}"]`).focus({ preventScroll: true });
+  };
 }
 
 function modul(id) {
   const m = MODULE.find((x) => x.id === id); if (!m) return nichtDa();
   const i = MODULE.indexOf(m);
-  inhalt.innerHTML = `<div class="huelle">${kopf('', 'Karte', m.titel, m.kurz)}<ol class="lektionen">${m.lektionen.map((l) => `<li class="${gelesen(l.id) ? 'da' : ''}"><a href="#/lektion/${l.id}"><strong>${l.titel}</strong><small>${gelesen(l.id) ? 'Gelesen' : `${l.min} Minuten`}</small></a></li>`).join('')}</ol>
+  inhalt.innerHTML = `<div class="huelle">${kopf('', 'Karte', m.titel, m.kurz)}<ol class="lektionen">${m.lektionen.map((l) => `<li class="${gelesen(l.id) ? 'da' : ''}"><a href="#/lektion/${l.id}"><span><strong>${l.titel}</strong>${ROLLEN[l.id]?.[0] !== 'san' ? `<em>${BEREICHE[ROLLEN[l.id][0]]}${aufWeg(l) ? '' : ', später'}</em>` : ''}</span><small>${gelesen(l.id) ? 'Gelesen' : `${l.min} Minuten`}</small></a></li>`).join('')}</ol>
     <section><h2>Fragen zum Modul</h2><p>Alle ${m.lektionen.reduce((a, l) => a + l.fragen.length, 0)} Fragen aus diesem Modul am Stück.</p><div class="frage"><button type="button" class="knopf zweit">Fragen starten</button></div></section>
     ${MODULE[i + 1] ? `<p class="nachbar"><a href="#/modul/${MODULE[i + 1].id}">Nächstes Modul: ${MODULE[i + 1].titel}</a></p>` : ''}</div>`;
   inhalt.querySelector('.kopf').insertAdjacentHTML('afterbegin', `<div class="grosszeichen">${zeichen(m.id, 76)}</div>`);
@@ -113,14 +122,22 @@ function pruefstand(id) {
   return `<details class="tiefer pruefstand grad-${p.grad}"><summary>Prüfstand: ${GRAD[p.grad]}</summary>${p.ok ? `<p><strong>Abgeglichen:</strong> ${zeile(p.ok)}</p>` : ''}${p.offen ? `<p><strong>Nicht abgeglichen:</strong> ${zeile(p.offen)}</p>` : ''}${p.q?.length ? `<ul>${p.q.map((k) => `<li><a href="${esc(quellen[k][2])}" target="_blank" rel="noopener">${quellen[k][0]}</a></li>`).join('')}</ul>` : ''}<p class="klein">Stand ${PRUEFDATUM}, abgeglichen von einer KI, nicht von einer Ausbildungskraft.</p></details>`;
 }
 
+// Zeigt je Lektion, was das Thema im Sanitätsdienst bedeutet und was erst später dazukommt.
+function rollenhinweis(id) {
+  const [b, san, mehr] = ROLLEN[id] || []; if (!san) return '';
+  const zweit = b === 'kats' ? 'kats' : 'rd';
+  const zeilen = [['sanitaetsdienst', 'san', san], [zweit === 'kats' ? 'kats' : 'rettungsdienst', zweit, mehr]];
+  return `<dl class="rolle">${zeilen.map(([z, k, t]) => `<div>${zeichen(z, 38)}<dt>Im ${BEREICHE[k]}</dt><dd>${zeile(t)}</dd></div>`).join('')}</dl>`;
+}
+
 const REIZ = [[3, 'Reizt mich'], [2, 'Ist in Ordnung'], [1, 'Eher nicht meins']];
 function lektionZeigen(id) {
   const l = lektion(id); if (!l) return nichtDa();
-  const i = LEKTIONEN.indexOf(l), n = LEKTIONEN[i + 1];
-  inhalt.innerHTML = `<article class="huelle">${kopf(`modul/${l.modul.id}`, l.modul.titel, l.titel)}<div class="lesetext">${setzen(l.text)}</div>${pruefstand(id)}
+  const i = LEKTIONEN.indexOf(l), n = LEKTIONEN.slice(i + 1).find((x) => aufWeg(x) || !aufWeg(l));
+  inhalt.innerHTML = `<article class="huelle">${kopf(`modul/${l.modul.id}`, l.modul.titel, l.titel)}${rollenhinweis(id)}<div class="lesetext">${setzen(l.text)}</div>${pruefstand(id)}
     <section class="pruefstein"><h2>Sitzt es?</h2><div class="frage"></div></section>
     <section class="reiz"><h2>Wie war dieses Thema für dich?</h2><p>Nicht, ob du es konntest, sondern ob du mehr davon willst. Das fließt in dein Lagebild ein.</p><div class="wahl" role="group" aria-label="Interesse">${REIZ.map(([w, t]) => `<button type="button" class="chip" data-w="${w}" aria-pressed="${stand.reiz[id] === w}">${t}</button>`).join('')}</div></section>
-    <footer class="fuss">${n ? `<a class="weiter" href="#/lektion/${n.id}">${zeichen(n.modul.id, 46)}<span><small>Als Nächstes</small><strong>${n.titel}</strong><small>${n.modul.titel}, ${n.min} Minuten</small></span></a>` : `<a class="weiter" href="#/fuermich">${zeichen('entschluss', 46)}<span><small>Letzte Lektion geschafft</small><strong>Dein Entschluss</strong></span></a>`}</footer></article>`;
+    <footer class="fuss">${n ? `<a class="weiter" href="#/lektion/${n.id}">${zeichen(n.modul.id, 46)}<span><small>Als Nächstes</small><strong>${n.titel}</strong><small>${n.modul.titel}, ${n.min} Minuten</small></span></a>` : `<a class="weiter" href="#/fuermich">${zeichen('entschluss', 46)}<span><small>Letzte Lektion auf deinem Lernweg</small><strong>Dein Entschluss</strong></span></a>`}</footer></article>`;
   abbildungenEinsetzen(inhalt);
   const f = inhalt.querySelector('.frage');
   const abschluss = () => { const neu = !gelesen(id); if (neu) { stand.gelesen[id] = Date.now(); sichern(); } return neu; };
@@ -147,7 +164,7 @@ function ueben(teil) {
   inhalt.innerHTML = `<div class="huelle">${kopf(null, '', 'Üben')}
     <a class="gross" href="#/ueben/karten"><strong>Karteikasten</strong><span>${offen ? `${zahl(offen, 'Karte ist', 'Karten sind')} fällig` : da ? 'Für heute ist alles wiederholt' : 'Füllt sich mit jeder Lektion, die du abschließt'}</span></a>
     <h2>Handgriffe und Blick schulen</h2><ul class="trainerliste">${Object.entries(TRAINER).map(([k, t]) => `<li><a href="#/ueben/${k}"><strong>${t.titel}</strong><span>${t.text}</span>${t.best && Number(stand.bestwerte[k]) ? `<small>Bestwert: ${t.best(Number(stand.bestwerte[k]))}</small>` : ''}</a></li>`).join('')}</ul>
-    <h2>Wie weit bist du?</h2><a class="gross" href="#/ueben/pruefung"><strong>Probeprüfung</strong><span>30 Fragen aus allen Modulen in 30 Minuten</span>${Number(stand.bestwerte.pruefung) ? `<small>Bestwert: ${Number(stand.bestwerte.pruefung)} %</small>` : ''}</a></div>`;
+    <h2>Wie weit bist du?</h2><a class="gross" href="#/ueben/pruefung"><strong>Probeprüfung</strong><span>30 Fragen in 30 Minuten, passend zu deinem Lernweg</span>${Number(stand.bestwerte.pruefung) ? `<small>Bestwert: ${Number(stand.bestwerte.pruefung)} %</small>` : ''}</a></div>`;
 }
 
 function karteikasten() {
@@ -183,11 +200,11 @@ function karteikasten() {
 }
 
 function pruefung() {
-  inhalt.innerHTML = `<div class="huelle">${kopf('ueben', 'Üben', 'Probeprüfung')}<div class="frage"><p>30 Fragen aus allen Modulen, gemischt. Du hast 30 Minuten und siehst die Auflösung erst am Ende. Ab 60 % gilt der Test hier als bestanden. Er zeigt dir Lücken, eine amtliche Prüfung bildet er nicht ab.</p><button type="button" class="knopf">Prüfung beginnen</button></div></div>`;
+  inhalt.innerHTML = `<div class="huelle">${kopf('ueben', 'Üben', 'Probeprüfung')}<div class="frage"><p>30 gemischte Fragen zu deinem Lernweg „${LERNWEGE[lernweg()][0]}“. Du hast 30 Minuten und siehst die Auflösung erst am Ende. Ab 60 % gilt der Test hier als bestanden. Er zeigt dir Lücken, eine amtliche Prüfung bildet er nicht ab.</p><button type="button" class="knopf">Prüfung beginnen</button></div></div>`;
   const f = inhalt.querySelector('.frage');
   f.querySelector('.knopf').onclick = () => {
     f.innerHTML = '<p class="uhr" role="timer">30:00</p><div class="runde"></div>';
-    const start = Date.now(), liste = mischen(FRAGEN).slice(0, 30), beantwortet = []; let uhr = 0;
+    const start = Date.now(), liste = mischen(FRAGEN.filter((x) => aufWeg(x.l))).slice(0, 30), beantwortet = []; let uhr = 0;
     const fertig = (a) => {
       clearInterval(uhr); aufraeumen = null;
       const p = Math.round(a.filter((x) => x.ok).length / liste.length * 100);
@@ -286,7 +303,7 @@ const AUSSAGEN = [
 ];
 const STUFEN = [[3, 'Stimmt'], [2, 'Eher ja'], [1, 'Eher nein'], [0, 'Nein']];
 const BODEN = { wochenende: 'Zeit: Sag früh, was du realistisch geben kannst. Zwei verlässliche Dienste im Quartal sind mehr wert als zehn abgesagte.', team: 'Einordnen: Im Einsatz gibt es klare Führung. Frag beim Besuch, wie dort mit Kritik und Ideen umgegangen wird.', rueckhalt: 'Rückhalt: Sprich vor dem Einstieg mit deinen Leuten darüber, was ein Alarm am Sonntag bedeutet.' };
-const FRAGELISTE = ['Welche Dienste macht eure Gliederung wirklich, und wie oft?', 'Wie sieht der Weg vom ersten Abend bis zum ersten eigenen Dienst aus?', 'Wer bezahlt Lehrgänge, Kleidung und Fahrtkosten? Gibt es eine Verpflichtung danach?', 'Fördert ihr die Ausbildung zum Rettungssanitäter?', 'Gehört ihr zu einer Einsatzeinheit, und wie oft wurdet ihr zuletzt alarmiert?', 'Wie läuft die Nachsorge nach belastenden Einsätzen?', 'Wie stark ist das kirchliche Leben im Alltag spürbar?', 'Wie bin ich im Dienst versichert?', 'Kann ich einen Dienst als Gast begleiten?'];
+const FRAGELISTE = ['Welche Dienste macht eure Gliederung wirklich, und wie oft?', 'Wie sieht der Weg vom ersten Abend bis zum ersten eigenen Dienst aus?', 'Wer bezahlt Lehrgänge, Kleidung und Fahrtkosten? Gibt es eine Verpflichtung danach?', 'Fördert ihr die Ausbildung zum Rettungssanitäter?', 'Gehört ihr zu einer Einsatzeinheit, und wie oft wurdet ihr zuletzt alarmiert?', 'Wie läuft die Nachsorge nach belastenden Einsätzen?', 'Wie stark ist das kirchliche Leben im Alltag spürbar?', 'Wie bin ich im Dienst versichert?', 'Kann ich einen Dienst als Gast begleiten?', 'Fahrt ihr auch ehrenamtlich im Rettungsdienst, und welche Ausbildung brauche ich dafür?'];
 const SCHRITTE = ['Erste-Hilfe-Kurs auffrischen, er wird ohnehin gebraucht', 'Gliederung in der Nähe suchen und eine kurze Nachricht schreiben', 'Einen Gruppenabend besuchen', 'Zum Vergleich eine zweite Organisation anschauen', 'Impfausweis heraussuchen, vor allem Hepatitis B', 'Mit Familie oder Partner über die Zeit sprechen', 'Eine Nacht darüber schlafen'];
 const ENTSCHLUSS = [['ja', 'Ich schaue vorbei'], ['offen', 'Ich brauche noch mehr Bild'], ['nein', 'Das ist nichts für mich']];
 const ANTWORT = { ja: 'Gut. Nimm die Fragen von oben mit. Der erste Abend verpflichtet dich zu nichts.', offen: 'Dann erkunde weiter. Oft klärt ein begleiteter Dienst mehr als zehn Lektionen.', nein: 'Auch das ist ein klares Lagebild. Was du gelernt hast, hilft dir trotzdem, wenn neben dir jemand umfällt.' };

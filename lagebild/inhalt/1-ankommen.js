@@ -37,6 +37,63 @@ Nein. Die Malteser nehmen Menschen unabhängig von der Religion auf. Erwartet wi
     ],
   },
   {
+    id: 'malteser-bereiche', titel: 'Sanitätsdienst oder Rettungsdienst?', min: 6,
+    text: `
+Beides klingt ähnlich, und auf beiden Jacken kann Malteser stehen. Es sind aber zwei verschiedene Aufgaben. Im Ehrenamt fängst du fast immer im **Sanitätsdienst** an.
+
+## Kurz gesagt
+- **Sanitätsdienst**: Du bist schon da, bevor etwas passiert. Du sicherst eine Veranstaltung ab, versorgst vor Ort und holst bei Bedarf den Rettungsdienst.
+- **Rettungsdienst**: Du wirst gerufen, wenn etwas passiert ist. Du behandelst und bringst Menschen in die Klinik, rund um die Uhr.
+
+## Im Vergleich
+| | Sanitätsdienst | Rettungsdienst |
+| Auftrag | vom Veranstalter, oft weil die Behörde es verlangt | gesetzliche Aufgabe von Kreis oder kreisfreier Stadt |
+| Zeit | geplanter Termin | Schichten, Tag und Nacht |
+| Ort | Fest, Konzert, Sport | Wohnung, Straße, Pflegeheim |
+| Alarm | Streife, Zuruf, Funk | Leitstelle über 112 |
+| Typisch | Blasen, Kreislauf, Schnittwunden, Alkohol | Atemnot, Brustschmerz, Stürze, Krankentransport |
+| Ausbildung | Einsatzsanitäter, meist 80 UE und Praktikum | Rettungssanitäter, mindestens 520 Stunden |
+| Transport | in der Regel nicht | ja |
+| Ende | Übergabe an den Rettungsdienst oder Entlassung vor Ort | Übergabe in der Klinik |
+
+## Derselbe Notfall, zwei Rollen
+Auf einem Konzert bekommt ein Mann starke Brustschmerzen.
+
+@@ staffel
+
+1. **Du auf Streife**: erkennst den Verdacht, forderst sofort nach, beruhigst, lagerst, misst Werte, hältst den AED bereit.
+2. **Du weist ein**: Jemand holt den Rettungswagen an der Zufahrt ab.
+3. **Übergabe**: Was ist passiert, seit wann, welche Werte, was habt ihr getan?
+4. **Der Rettungsdienst**: schreibt ein EKG, gibt Medikamente, wählt die Klinik und fährt.
+5. **Du**: füllst auf, dokumentierst und bist wieder einsatzbereit.
+
+Dein Teil ist nicht die kleinere Version. Die ersten Minuten hat nur, wer schon da ist.
+
+## Was in beiden gleich ist
+xABCDE, Wiederbelebung, Hygiene, Schweigepflicht, Übergabe und Teamarbeit. Alles, was du im Sanitätsdienst lernst, nimmst du mit, falls du später weitergehst.
+
+?? Auf dem Fest stand ein Rettungswagen der Malteser. War das Rettungsdienst? :: Nicht unbedingt. Bei größeren Veranstaltungen gehören Kranken- oder Rettungswagen zum Sanitätsdienst vor Ort. Die Besatzung braucht dann trotzdem eine Ausbildung aus dem Rettungsdienst. Ob und wohin transportiert wird, geschieht in Absprache mit der Leitstelle.
+
+?? Kann ich ehrenamtlich im Rettungsdienst mitfahren? :: Mancherorts ja, etwa zur Verstärkung oder als dritte Person im Praktikum. Für einen festen Platz auf dem Rettungswagen brauchst du in der Regel mindestens den Rettungssanitäter. Ob deine Gliederung das anbietet, ist sehr verschieden. Frag direkt danach.
+
+?? Warum heißt es im Katastrophenschutz auch Sanitätsdienst? :: Dort ist damit eine Einheit gemeint, die bei vielen Verletzten Behandlungsplätze aufbaut. Die Menschen sind oft dieselben wie bei Veranstaltungen, der Auftrag kommt aber von Kreis, Land oder Bund.
+
+## So hilft dir die App dabei
+Unter dem Titel jeder Fachlektion steht, was das Thema im Sanitätsdienst bedeutet und was erst im Rettungsdienst dazukommt. Auf der Startseite wählst du deinen **Lernweg**. Voreingestellt ist der Sanitätsdienst.
+
+!! Sanitätsdienst: da sein, erkennen, erstversorgen, übergeben. Rettungsdienst: anfahren, behandeln, transportieren.`,
+    fragen: [
+      ['Was ist im Sanitätsdienst in der Regel nicht deine Aufgabe?', ['Patienten in die Klinik fahren'], ['Den Rettungsdienst nachfordern', 'Eine Übergabe machen', 'Vitalwerte messen'], 'Den Transport übernimmt in der Regel der Rettungsdienst. Du versorgst bis zu seinem Eintreffen und übergibst.'],
+      ['Wer trägt den Rettungsdienst?', ['Kreise und kreisfreie Städte'], ['Der Veranstalter', 'Die Malteser allein', 'Jede Klinik für sich'], 'Der Rettungsdienst ist eine öffentliche Aufgabe. Organisationen wie die Malteser können damit beauftragt werden.'],
+      ['Was stimmt für deinen Einstieg als ehrenamtliche Person?', ['Üblich ist der Sanitätsdienst als Einsatzsanitäter', 'Das Gelernte zählt auch später im Rettungsdienst'], ['Du brauchst zuerst 520 Stunden Ausbildung', 'Du fährst ab dem ersten Tag mit Blaulicht'], 'Die 520 Stunden gelten für den Rettungssanitäter. Für den Sanitätsdienst reicht zunächst der Einsatzsanitäter.'],
+    ],
+    karten: [
+      ['Sanitätsdienst und Rettungsdienst in je vier Worten', 'Sanitätsdienst: da sein, erkennen, erstversorgen, übergeben. Rettungsdienst: gerufen werden, anfahren, behandeln, transportieren.'],
+      ['Wer beauftragt Sanitätsdienst und Rettungsdienst?', 'Sanitätsdienst: der Veranstalter. Rettungsdienst: Kreis oder kreisfreie Stadt als gesetzliche Aufgabe.'],
+      ['Welche Ausbildung für welchen Bereich?', 'Sanitätsdienst: Einsatzsanitäter, meist 80 UE. Rettungsdienst: Rettungssanitäter, mindestens 520 Stunden.'],
+    ],
+  },
+  {
     id: 'malteser-weg', titel: 'Der Ausbildungsweg', min: 7,
     text: `
 Die Ausbildung ist gestuft. Du kannst auf jeder Stufe bleiben, und jede ist für sich nützlich. Eine Unterrichtseinheit (UE) dauert 45 Minuten.

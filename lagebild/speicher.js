@@ -1,6 +1,6 @@
 // Lernstand im Gerät. Alles liegt unter einem Schlüssel, damit Sichern und Wiederherstellen einfach bleibt.
 const SCHLUESSEL = 'lagebild.v1';
-const leer = () => ({ gelesen: {}, fragen: {}, karten: {}, reiz: {}, faelle: {}, bestwerte: {}, profil: {}, haken: {}, notizen: '', entschluss: '', thema: 'auto' });
+const leer = () => ({ gelesen: {}, fragen: {}, karten: {}, reiz: {}, faelle: {}, bestwerte: {}, profil: {}, haken: {}, notizen: '', entschluss: '', thema: 'auto', weg: 'san' });
 
 const istObjekt = (x) => x && typeof x === 'object' && !Array.isArray(x);
 
