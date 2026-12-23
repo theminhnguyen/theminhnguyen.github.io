@@ -7,6 +7,7 @@ const p = (grad, ok, offen, ...q) => ({ grad, ok, offen, q });
 export const PRUEFSTAND = {
 'malteser-wer': p('teils', 'Aufgabenfelder im Ehrenamt.', 'Beschreibungen des Vereinslebens. Dein Standort kann anders arbeiten.', 'malt'),
 'malteser-bereiche': p('teils', 'Auftrag, Träger, Anmeldung und Abstimmung mit der Leitstelle, Umfang der Ausbildungen. Gesetz und Stadtvorgaben nur über Suchauszüge.', 'Ob du ehrenamtlich im Rettungsdienst mitfahren kannst, regelt jede Gliederung selbst. Die Rollenhinweise in den anderen Lektionen sind allgemeines Lehrwissen.', 'rettg', 'bonn', 'nrw', 'malt'),
+'malteser-vorort': p('ja', 'Geschichte, Dienststelle, Aufgaben, Kontakt, Wochenenddienst auf dem Rettungswagen und Krankentransport. Alles im Original gelesen.', 'Angaben können veralten, die Seite der Feuerwehr trägt kein Datum. Der Abschnitt „Was hier besonders wichtig ist“ ist eine allgemeine Einschätzung.', 'dorm', 'dormm', 'dormfw', 'dormk'),
 'malteser-weg': p('ja', 'Stufen im Katastrophenschutz, Umfang der Lehrgänge, Stunden und Zugang zum Rettungssanitäter nach der neuen NRW-Verordnung.', 'Umfang des Einsatzsanitäters: Die Standorte nennen verschiedene Zahlen.', 'nrw', 'malt', 'mbz'),
 'malteser-alltag': p('nein', '', 'Erfahrungsbild ohne Belege. Sprich darüber beim ersten Gruppenabend.'),
 'recht-duerfen': p('nein', '', 'Die Paragrafen sind aus allgemeinem Wissen beschrieben, nicht am Gesetzestext geprüft. Das ist keine Rechtsberatung.'),
