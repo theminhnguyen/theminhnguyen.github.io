@@ -30,6 +30,8 @@ pep: ['Leitlinie HIV-Postexpositionsprophylaxe', 'Nadelstich, Fassung von 2022',
 sicht: ['Sichtungs-Konsensus-Konferenzen und Glossar Sichtung', 'Sichtungskategorien, Vorsichtung', 'https://link.springer.com/article/10.1007/s10049-025-01547-y'],
 mtf: ['BBK: Medizinische Task Force', 'Teileinheiten, Fahrzeuge, Stärke. Im Original gelesen', 'https://www.bbk.bund.de/DE/Themen/Gesundheitlicher-Bevoelkerungsschutz/Sanitaetsdienst/MTF/Teileinheiten-Leistungen-Fahrzeuge/teileinheiten-leistungen-fahrzeuge_node.html'],
 bbk: ['BBK: Vorsorgen für Krisen und Katastrophen', 'Vorrat, Sirenen, Warnung. Im Original gelesen', 'https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile'],
+rettg: ['Rettungsgesetz NRW', 'Aufgaben und Träger des Rettungsdienstes. Nur über Suchauszüge geprüft', 'https://recht.nrw.de/lrgv/gesetz/01012016-gesetz-ueber-den-rettungsdienst-sowie-die-notfallrettung-und-den/'],
+bonn: ['Feuerwehr Bonn: Sanitätsdienst bei Veranstaltungen', 'Vorgaben einer Stadt in NRW, Abgrenzung zum Rettungsdienst. Nur über Suchauszüge geprüft', 'https://www.bonn.de/medien-global/amt-37/260910_Sanitaetsdienst-bei-Veranstaltungen_Freigabeversion.pdf'],
 malt: ['Malteser: Einstieg im Katastrophenschutz (Stuttgart)', 'Ausbildungsstufen im Ehrenamt', 'https://www.malteser.de/standorte/stuttgart/katastrophenschutz/dein-einstieg-bei-uns.html'],
 mbz: ['Malteser Bildungszentrum Rheinland', 'Lehrgänge Rettungsdienst und Katastrophenschutz', 'https://www.malteser-bildungszentrum-rheinland.de/hauptmenue/rettungsdienst/ausbildung.html'],
 };

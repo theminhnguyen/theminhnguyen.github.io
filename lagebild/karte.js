@@ -57,20 +57,21 @@ const hoehen = (x, y, r, n, s) => Array.from({ length: n }, (_, k) => {
 
 const BAHN = 'M-400-60L-10 30C90 50 120 160 260 160S420 60 420 60L800-200';
 
-export function karteZeichnen(module, anteil) {
-  const erste = module.findIndex((m) => anteil(m) < 1);
+export function karteZeichnen(module, anteil, imWeg = () => true) {
+  const erste = module.findIndex((m) => imWeg(m) && anteil(m) < 1);
   const jetzt = erste < 0 ? module.length : erste;
   const orte = folge.map((id, i) => {
     const [x, y, name] = ORT[id];
     const m = module.find((q) => q.id === id);
     const a = m ? anteil(m) : (erste < 0 ? 1 : 0);
-    const u = i === jetzt ? 51 : 43;
+    const u = i === jetzt ? 51 : 43, spaeter = m && !imWeg(m);
     const ziel = m ? `#/modul/${id}` : '#/fuermich';
-    const text = m ? `${m.titel}, ${Math.round(a * 100)} Prozent gelesen` : name;
-    return `<a class="ort${a >= 1 ? ' fertig' : ''}${i === jetzt ? ' jetzt' : ''}" href="${ziel}" aria-label="${esc(text)}" transform="translate(${x} ${y})">
+    const text = m ? `${m.titel}, ${Math.round(a * 100)} Prozent gelesen${spaeter ? ', nicht auf deinem Lernweg' : ''}` : name;
+    return `<a class="ort${a >= 1 ? ' fertig' : ''}${i === jetzt ? ' jetzt' : ''}${spaeter ? ' spaeter' : ''}" href="${ziel}" aria-label="${esc(text)}" transform="translate(${x} ${y})">
       <circle class="treffer" r="44"/>${i === jetzt ? '<circle class="puls" r="33"/>' : ''}
       <g class="z">${ZEICHEN[id]}</g>
       <text class="halo" y="${u}">${name}</text><text y="${u}">${name}</text>
+      ${spaeter && !a ? `<text class="halo klein" y="${u + 15}">später</text><text class="klein" y="${u + 15}">später</text>` : ''}
       ${m && a > 0 && a < 1 ? `<path class="bg" d="M-20 ${u + 8}H20"/><path class="fg" d="M-20 ${u + 8}H${(-20 + 40 * a).toFixed(1)}"/>` : ''}
       ${m && a >= 1 ? '<path class="ok" d="M18-27 23-22 32-32"/>' : ''}</a>`;
   }).join('');
