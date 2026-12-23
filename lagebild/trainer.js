@@ -1,5 +1,6 @@
 import { RHYTHMEN, monitor } from './ekg.js';
 import { abbildungenEinsetzen } from './abbildungen.js';
+import { tafel } from './anatomie.js';
 import { stand, sichern } from './speicher.js';
 
 export const mischen = (a) => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
@@ -11,7 +12,7 @@ function takt(el) {
     <div class="takt"><div class="skala" aria-hidden="true"><i class="ziel"></i><b></b><span style="left:0">60</span><span style="left:44.4%">100</span><span style="left:66.6%">120</span><span style="left:100%">150</span></div>
     <button type="button" class="thorax"><strong>Hier tippen</strong><span>Der erste Tipp startet die Runde</span></button>
     <dl class="messwerte"><div><dt>Tempo</dt><dd data-w="tempo">0</dd></div><div><dt>Kompression</dt><dd data-w="zahl">0 / 30</dd></div><div><dt>Zeit übrig</dt><dd data-w="zeit">2:00</dd></div></dl></div>
-    <div class="reihe"><button type="button" class="knopf zweit" data-ton aria-pressed="false">Taktgeber mit Ton (110)</button></div><div class="auswertung" aria-live="polite"></div>`;
+    <div class="reihe"><button type="button" class="knopf zweit" data-ton aria-pressed="false">Taktgeber mit Ton (110)</button></div><p class="klein">Kein Ton? Am iPhone den Stummschalter ausstellen und die Lautstärke erhöhen.</p><div class="auswertung" aria-live="polite"></div>`;
   const q = (s) => el.querySelector(s), w = (n) => q(`[data-w=${n}]`);
   const flaeche = q('.thorax');
   let tipps = [], zahl = 0, beginn = 0, uhr = 0, atmen = 0, alle = [], ton = null, tonUhr = 0;
@@ -179,6 +180,12 @@ function funk(el) {
   neu();
 }
 
+function anatomie(el, art = 'skelett') {
+  el.innerHTML = `<p class="vorspann">Zehn Fragen, je zwei Versuche. Gezählt wird, was du auf Anhieb findest.</p><div class="wahl" role="group" aria-label="Tafel">${[['skelett', 'Skelett'], ['organe', 'Organe']].map(([k, n]) => `<button type="button" class="chip" data-tafel="${k}" aria-pressed="${k === art}">${n}</button>`).join('')}</div><div class="abb"></div>`;
+  el.querySelector('.wahl').onclick = (e) => { const b = e.target.closest('[data-tafel]'); if (b) anatomie(el, b.dataset.tafel); };
+  tafel(el.querySelector('.abb'), art, { fertig: (gut) => bestwert('anatomie', gut) }).start();
+}
+
 function haut(el) {
   el.innerHTML = '<p class="vorspann">Tippe verbrannte Körperteile an und lies die Fläche ab. Gezählt wird ab Grad 2. Ab 10 % ist eine Spezialklinik zu erwägen.</p><figure class="abb" data-abb="neunerregel"></figure>';
   abbildungenEinsetzen(el);
@@ -190,5 +197,6 @@ export const TRAINER = {
   sichtung: { titel: 'Vorsichtung', text: 'Zehn Betroffene, vier Möglichkeiten, eine Uhr', start: sichtung, best: (b) => `${b} von 10` },
   gcs: { titel: 'Glasgow Coma Scale', text: 'Befund lesen, Punkte vergeben', start: gcs, best: (b) => `Serie ${b}` },
   funk: { titel: 'Buchstabieren', text: 'Altes und neues Funkalphabet', start: funk },
+  anatomie: { titel: 'Anatomie finden', text: 'Knochen und Organe am Bild zeigen', start: anatomie, best: (b) => `${b} von 10` },
   haut: { titel: 'Verbrannte Fläche', text: 'Neunerregel zum Antippen', start: haut },
 };

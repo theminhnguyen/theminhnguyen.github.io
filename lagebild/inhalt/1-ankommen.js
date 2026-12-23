@@ -71,7 +71,15 @@ Die 520 Stunden gelten bundesweit als Empfehlung. Wie sie verteilt sind, regelt 
 ## Danach
 Neben der Medizin gibt es weitere Wege: Betreuungsdienst, Technik und Sicherheit, Sprechfunk, psychosoziale Notfallversorgung, Führung (Trupp, Gruppe, Zug) und die Ausbildung anderer. Einmal gelernt reicht nicht: Regelmäßige Fortbildung ist Pflicht. Im Rettungsdienst in NRW sind es mindestens 30 Stunden pro Jahr.
 
-!! Verordnungen ändern sich. In NRW ist im Dezember 2026 eine neue Fassung der Ausbildungs- und Prüfungsverordnung erschienen. Die Stundenangaben hier stammen aus der Fassung davor. Lass dir den aktuellen Stand vom Bildungszentrum geben.`,
+## Was du für den Rettungssanitäter in NRW vorlegst
+- Ausweis und ärztliches Attest, höchstens drei Monate alt
+- Hauptschulabschluss, gleichwertige Schulbildung oder abgeschlossene Berufsausbildung
+- Führungszeugnis oder eidesstattliche Versicherung
+- Deutsch mindestens B2, falls der Abschluss aus dem Ausland stammt
+
+Bis zu 30 Prozent der Theorie dürfen als Live-Unterricht online stattfinden.
+
+!! Verordnungen ändern sich. Die Angaben hier entsprechen der Fassung für NRW, die seit dem 2. Dezember 2026 gilt. Andere Länder haben eigene Regeln.`,
     fragen: [
       ['Wie viele Stunden umfasst die Ausbildung zum Rettungssanitäter mindestens?', ['520'], ['80', '160', '4600'], '520 Stunden sind der bundesweit übliche Mindestumfang. 80 UE hat typischerweise der Einsatzsanitäter, 160 Stunden der Rettungshelfer NRW.'],
       ['Was ist bei den Maltesern die erste notfallmedizinische Qualifikation nach der Ersten Hilfe?', ['Einsatzsanitäter'], ['Notfallsanitäter', 'Gruppenführer', 'Rettungssanitäter'], 'Der Einsatzsanitäter baut direkt auf der Ersten Hilfe auf. Rettungshelfer und Rettungssanitäter sind die nächsten Stufen.'],
@@ -243,7 +251,7 @@ Bei Hochspannung (ab 1000 Volt), also Bahnstrom und Freileitungen: mindestens **
 ?? Warum ist Kohlenmonoxid so tückisch? :: Es ist unsichtbar, geruchlos und bindet über 200-mal stärker an Hämoglobin als Sauerstoff. Ein normales Pulsoxymeter erkennt den Unterschied nicht und zeigt beruhigende Werte. Mehrere Personen mit Kopfschmerzen und Übelkeit im selben Raum: sofort raus, Feuerwehr rufen. Viele Teams tragen deshalb CO-Warner am Rucksack.
 
 ## Aggression
-Halte Abstand von mindestens einer Armlänge, bleib seitlich versetzt, sprich ruhig und in kurzen Sätzen, halte dir den Fluchtweg offen. Kippt die Lage, ziehst du dich zurück und rufst die Polizei.
+Halte Abstand von mindestens einer Armlänge, bleib seitlich versetzt, sprich ruhig und in kurzen Sätzen, halte dir den Fluchtweg offen. Kippt die Lage, ziehst du dich zurück und rufst die Polizei. Mehr dazu in der nächsten Lektion.
 
 !! Erst schauen, dann laufen. Zehn Sekunden Überblick sind keine verlorene Zeit.`,
     fragen: [
@@ -255,6 +263,66 @@ Halte Abstand von mindestens einer Armlänge, bleib seitlich versetzt, sprich ru
       ['Gefahrenschema 4A 1C 4E', 'Atemgifte, Angstreaktion, Ausbreitung, Atomare Strahlung. Chemische Stoffe. Erkrankung/Verletzung, Explosion, Elektrizität, Einsturz.'],
       ['Die vier S', 'Scene, Safety, Situation, Support.'],
       ['Warum täuscht das Pulsoxymeter bei CO?', 'Es kann CO-Hämoglobin nicht von sauerstoffbeladenem Hämoglobin unterscheiden und zeigt zu hohe Werte.'],
+    ],
+  },
+  {
+    id: 'recht-gewalt', titel: 'Aggression und Gewalt', min: 7,
+    text: `
+Die meisten Menschen sind dankbar. Trotzdem werden Einsatzkräfte beschimpft, bedroht und angegriffen. Beleidigungen erleben viele, körperliche Angriffe deutlich weniger, und fast immer gibt es vorher Anzeichen.
+
+## Woher Aggression kommt
+| Auslöser | Was dahintersteckt |
+| Angst, Schmerz, Hilflosigkeit | Es geht nicht um dich, sondern um Kontrollverlust |
+| Alkohol und Drogen | Hemmungen fallen weg, Stimmung kippt schnell |
+| Krankheit | Unterzuckerung, Sauerstoffmangel, Kopfverletzung, Delir, Psychose, nach einem Krampf |
+| Situation | Warten, Zuschauer, Enge, Gefühl der Ungerechtigkeit |
+| Absicht | Gezielte Gewalt, auch gegen Uniform |
+
+!! Aggression ist auch ein Symptom. Wer plötzlich wütend wird, braucht eine Messung von Blutzucker und Sättigung, sobald das sicher möglich ist.
+
+## Frühe Warnzeichen
+Auf und ab gehen, geballte Fäuste, starrer Blick, lauter und schneller werdende Sprache, Distanz wird kleiner. Oder das Gegenteil: plötzlich ganz still. Auch die Umgebung zählt: Gruppen, Flaschen, Messer in Reichweite, Hunde.
+
+## Schon vor der Tür
+- Informationen der Leitstelle lesen, bei Hinweis auf Gewalt auf die Polizei warten
+- Nie allein hineingehen
+- Fahrzeug in Fluchtrichtung stellen
+- Beim Klingeln seitlich neben der Tür stehen
+- Rückweg merken, niemand schließt hinter euch ab
+
+## Deeskalieren
+1. **Eine Person spricht**, die andere sichert und beobachtet
+2. Abstand: mindestens eine, besser zwei Armlängen, leicht seitlich stehen, Hände sichtbar und offen
+3. Leise und langsam sprechen, kurze Sätze, siezen
+4. Gefühl benennen: „Ich sehe, dass Sie wütend sind. Ich möchte Ihnen helfen.“
+5. Wahl lassen: „Hier drinnen oder lieber draußen?“
+6. Grenze klar sagen: „Ich helfe Ihnen gern. Wenn Sie mich anfassen, gehen wir.“
+
+Vermeide: „Beruhigen Sie sich“, Belehrungen, Diskussionen darüber, wer recht hat, Anfassen ohne Ankündigung, vor Publikum bloßstellen.
+
+## Rückzug ist richtig
+Bei Waffen, Drohung oder schlechtem Gefühl geht ihr. Vereinbart vorher ein **Codewort**, das für alle bedeutet: sofort raus. Dann Polizei, Leitstelle, Abstand. Material bleibt liegen.
+
+?? Mache ich mich strafbar, wenn ich mich zurückziehe? :: Hilfe muss zumutbar sein. Niemand verlangt, dass du dich in erhebliche eigene Gefahr begibst. Du hilfst weiter, soweit es geht: Notruf, Polizei nachfordern, Lage beobachten, zurückkehren, sobald es sicher ist. Dokumentiere, warum und wann du dich zurückgezogen hast.
+
+## Danach
+- Verletzungen versorgen lassen und als Unfall melden
+- Einsatzleitung informieren, Gedächtnisprotokoll schreiben
+- Anzeige: Nicht verschweigen. Wer Hilfeleistende von Feuerwehr, Katastrophenschutz oder Rettungsdienst angreift, macht sich nach § 115 StGB besonders strafbar. Ein Gesetzentwurf von 2026 sieht noch höhere Strafen vor
+- Mit dem Team sprechen, Nachsorge annehmen
+
+## Festhalten?
+Nur in Notwehr oder bei akuter Lebensgefahr, so kurz und so schonend wie möglich. **Niemals in Bauchlage** und niemals mit Druck auf Hals, Brust oder Rücken: Dabei können Menschen ersticken. Fixieren ist Sache von Polizei und Rettungsdienst.`,
+    fragen: [
+      ['Welche Sätze helfen eher, eine angespannte Lage zu beruhigen?', ['„Ich sehe, dass Sie wütend sind.“', '„Möchten Sie hier sitzen oder lieber draußen?“'], ['„Jetzt beruhigen Sie sich mal!“', '„Sie haben doch angefangen.“'], 'Gefühl benennen und eine echte Wahl geben. Befehle und Schuldfragen heizen an.'],
+      ['Ein bekannter Diabetiker wird plötzlich aggressiv. Was musst du mitdenken?', ['Unterzuckerung'], ['Nur schlechte Erziehung', 'Dass er gesund sein muss, weil er stark ist', 'Eine Erkältung'], 'Aggression kann ein Zeichen für Zuckermangel im Gehirn sein. Messen, sobald es sicher ist.'],
+      ['Jemand zieht ein Messer. Was ist richtig?', ['Sofort zurückziehen und Polizei rufen'], ['Das Messer wegnehmen', 'Den Rucksack einpacken und dann gehen', 'Weiterbehandeln und ignorieren'], 'Material ist ersetzbar. Erst Abstand, dann Notruf.'],
+    ],
+    karten: [
+      ['Deeskalation: Abstand und Haltung', 'Mindestens eine, besser zwei Armlängen, leicht seitlich, Hände offen und sichtbar.'],
+      ['Körperliche Ursachen für Aggression', 'Unterzuckerung, Sauerstoffmangel, Kopfverletzung, Delir, Vergiftung, nach einem Krampfanfall.'],
+      ['Warum nie in Bauchlage festhalten?', 'Druck auf Rücken und Brustkorb behindert die Atmung, es droht Ersticken.'],
+      ['Wozu ein Codewort im Team?', 'Es bedeutet für alle ohne Diskussion: sofort zurückziehen.'],
     ],
   },
   {

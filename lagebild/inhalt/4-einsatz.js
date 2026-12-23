@@ -132,6 +132,61 @@ Beides entbindet nicht von Rücksicht. Bei Rot in die Kreuzung nur im Schritttem
     ],
   },
   {
+    id: 'rd-geraete', titel: 'Medizinprodukte und Gerätecheck', min: 7,
+    text: `
+Defibrillator, Absaugpumpe, Beatmungsgerät, Spritzenpumpe, aber auch Pflaster und Trage: Alles, was der Behandlung dient, ist ein **Medizinprodukt**. Fehler damit sind selten spektakulär. Meist war ein Akku leer, eine Elektrode abgelaufen oder niemand kannte den Knopf.
+
+## Die Regeln
+In Deutschland gilt die **Medizinprodukte-Betreiberverordnung** (MPBetreibV). Für dich heißt das:
+- Benutzen darfst du nur Geräte, für die du die nötige Ausbildung oder Erfahrung hast **und** in die du eingewiesen bist
+- Vor jeder Anwendung überzeugst du dich, dass das Gerät funktioniert und in Ordnung ist
+- Die Gebrauchsanweisung muss erreichbar sein
+- Für besonders kritische Geräte (Anlage 1 der Verordnung, zum Beispiel Defibrillatoren) gelten strengere Regeln: Die Einweisung wird belegt und ein Medizinproduktebuch geführt
+
+!! „Ich habe das mal bei jemandem gesehen“ ist keine Einweisung. Ohne Einweisung fasst du das Gerät im Einsatz nicht an, außer als Laie einen AED: Der ist dafür gebaut.
+
+## Der Check zu Dienstbeginn
+| Gerät | Worauf du achtest |
+| AED, Defibrillator | Statusanzeige, Akku, Ablaufdatum der Pads, Kinderpads, Rasierer, Schere |
+| Sauerstoff | Druck, Druckminderer dicht, Masken, Schlüssel, Reserveflasche |
+| Absaugpumpe | läuft, saugt an (Schlauch abknicken: Sog steigt), Behälter leer, Katheter |
+| Beatmungsbeutel | Ventil, Reservoir, Masken in allen Größen, Gegendruck beim Zuhalten |
+| Blutdruckmessgerät | Manschettengrößen, hält den Druck |
+| Blutzuckermessgerät | Teststreifen: Ablaufdatum, passend zum Gerät |
+| Taschenlampe, Funk | geladen |
+
+## Prüffristen lesen
+Auf vielen Geräten kleben Plaketten:
+- **STK**: sicherheitstechnische Kontrolle
+- **MTK**: messtechnische Kontrolle, zum Beispiel bei Blutdruckmessgeräten
+
+Ist das Datum abgelaufen, wird das Gerät nicht eingesetzt, sondern gemeldet.
+
+## Defekt? Drei Schritte
+1. **Raus** aus dem Einsatz, deutlich kennzeichnen
+2. **Melden** an die zuständige Person, Ersatz besorgen
+3. **Aufschreiben**, was passiert ist
+
+Ist jemand durch ein Gerät zu Schaden gekommen oder wäre es fast, muss das gemeldet werden, und das Gerät bleibt unverändert zur Untersuchung liegen.
+
+## Einmal ist einmal
+Das Symbol mit der **durchgestrichenen 2** bedeutet: nicht wiederverwenden. Mehrfach verwendbare Teile gehen gekennzeichnet in die Aufbereitung. Eine beschädigte Sterilverpackung heißt: nicht mehr steril.
+
+?? Was tun, wenn das Gerät mitten im Einsatz ausfällt? :: Geh zurück zur einfachsten Methode. Pulsoxymeter tot: Haut, Atemfrequenz, Lippen. Blutdruckgerät defekt: Puls tasten, Rekapillarisierung. Beatmungsgerät streikt: abkoppeln und mit dem Beutel weiterbeatmen. Fehlersuche macht jemand, der gerade nicht behandelt. Deshalb übst du die Handgriffe ohne Technik zuerst.`,
+    fragen: [
+      ['Wann darfst du im Dienst ein Beatmungsgerät bedienen?', ['Wenn du dafür ausgebildet und eingewiesen bist'], ['Sobald du es dir im Internet angesehen hast', 'Wenn niemand anders da ist', 'Immer, es hat ja eine Automatik'], 'Einweisung und Qualifikation sind beide nötig.'],
+      ['Die Prüfplakette am Monitor ist seit zwei Monaten abgelaufen. Was tust du?', ['Nicht einsetzen und melden'], ['Trotzdem nehmen, er geht ja noch', 'Plakette entfernen', 'Selbst aufschrauben und prüfen'], 'Ein abgelaufenes Gerät gehört aus dem Verkehr, bis es geprüft ist.'],
+      ['Was bedeutet das Symbol mit der durchgestrichenen 2?', ['Nicht wiederverwenden'], ['Nur für zwei Personen', 'Zweite Wahl', 'Haltbar zwei Jahre'], 'Einmalprodukte werden nach einer Anwendung entsorgt.'],
+      ['Das Beatmungsgerät fällt aus. Erste Maßnahme?', ['Mit dem Beutel weiterbeatmen'], ['Gebrauchsanweisung lesen', 'Akku suchen', 'Hersteller anrufen'], 'Erst die Person, dann das Gerät.'],
+    ],
+    karten: [
+      ['MPBetreibV', 'Medizinprodukte-Betreiberverordnung: regelt, wer Geräte benutzen darf und wie sie geprüft werden.'],
+      ['Voraussetzungen, um ein Gerät zu benutzen', 'Ausbildung oder Erfahrung, Einweisung, Funktionsprüfung vor der Anwendung.'],
+      ['STK und MTK', 'Sicherheitstechnische und messtechnische Kontrolle.'],
+      ['Defektes Gerät: drei Schritte', 'Aus dem Einsatz nehmen und kennzeichnen, melden, aufschreiben.'],
+    ],
+  },
+  {
     id: 'rd-assistenz', titel: 'Assistenz: Infusion, Medikament, EKG', min: 8,
     text: `
 Gute Assistenz heißt, einen Schritt vorauszudenken. Diese Handgriffe übst du in der Schule hundertfach. Hier lernst du die Logik dahinter.
@@ -216,7 +271,7 @@ Auf Treppen geht es mit den Füßen voran abwärts und mit dem Kopf voran aufwä
 | Atemnot, Herz | Oberkörper hoch |
 | Schock durch Volumenmangel | flach, Beine erhöht |
 | Schädel-Hirn-Trauma, stabil | 30 Grad Oberkörper hoch, Kopf gerade |
-| Bewusstlos mit normaler Atmung | Seitenlage |
+| Bewusstlos mit normaler Atmung | Seitenlage, nach Unfall Rückenlage mit Esmarch-Handgriff |
 | Hochschwanger | linke Seite |
 | Bauchschmerz | Knie angewinkelt |
 | Verletzung an Brustkorb, wach | oft auf der verletzten Seite angenehmer |

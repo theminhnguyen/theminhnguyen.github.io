@@ -1,10 +1,12 @@
 // Offline-Speicher. DATEIEN und FASSUNG schreibt tools/build-lagebild-sw.js, bitte nicht von Hand ändern.
 /* <erzeugt> */
-const FASSUNG = '5a9ac5e8a9';
+const FASSUNG = '718c7002ae';
 const DATEIEN = [
   "abbildungen.js",
+  "anatomie.js",
   "app.js",
   "ekg.js",
+  "geraete.js",
   "./",
   "inhalt/1-ankommen.js",
   "inhalt/2-fundament.js",
@@ -13,6 +15,7 @@ const DATEIEN = [
   "inhalt/5-katastrophe.js",
   "inhalt/faelle.js",
   "inhalt/nachschlagen.js",
+  "inhalt/pruefstand.js",
   "karte.js",
   "manifest.webmanifest",
   "schrift/atkinson-hyperlegible-next-latin-wght-normal.woff2",

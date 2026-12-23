@@ -1,6 +1,9 @@
 // Abbildungen und kleine Interaktionen innerhalb der Lektionen (@@ name).
 import { RHYTHMEN, monitor } from './ekg.js';
 import { ZEICHEN } from './karte.js';
+import { tafel } from './anatomie.js';
+import { folge } from './geraete.js';
+import { zeile } from './text.js';
 
 const svg = (w, h, inhalt, titel) => `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${titel}">${inhalt}</svg>`;
 const unter = (t) => `<figcaption>${t}</figcaption>`;
@@ -86,6 +89,12 @@ const A = {
     <path class="fl st" d="M220 254H350V292H220Z"/>${T(285, 278, 'Rettungsmittelhalt', 'mitte stark')}<path class="fl st" d="M10 254H150V292H10Z"/>${T(80, 278, 'Bereitstellungsraum', 'mitte stark')}
     <path class="st" marker-end="url(#pf)" d="M122 61H152"/><path class="st" marker-end="url(#pf)" d="M208 90V140"/><path class="st" marker-end="url(#pf)" d="M285 224V252"/><path class="st" marker-end="url(#pf)" d="M150 273H218"/><path class="fl st" d="M6 142H86V190H6Z"/>${T(46, 163, 'Betreuungs-', 'mitte stark')}${T(46, 179, 'stelle', 'mitte stark')}<path class="st strich" marker-end="url(#pf)" d="M154 82 88 140"/>`, 'Raumordnung bei einem Massenanfall von Verletzten') + unter('Patienten bewegen sich in eine Richtung, Fahrzeuge kommen nur auf Abruf.'),
   warntafel: () => svg(360, 124, `<path class="tafel" d="M14 8H164V116H14Z"/><path class="tafel-l" d="M14 62H164"/>${T(89, 50, '33', 'mitte gross')}${T(89, 104, '1203', 'mitte gross')}${T(184, 34, 'Gefahrnummer', 'stark')}${T(184, 50, 'leicht entzündbare Flüssigkeit', 'klein')}${T(184, 88, 'UN-Nummer', 'stark')}${T(184, 104, 'Benzin', 'klein')}`, 'Orangefarbene Warntafel mit Gefahrnummer 33 und UN-Nummer 1203'),
+  skelett: (el) => { tafel(el, 'skelett'); },
+  organe: (el) => { tafel(el, 'organe'); },
+  'folge-helm': (el) => folge(el, 'helm', zeile),
+  'folge-schaufeltrage': (el) => folge(el, 'schaufeltrage', zeile),
+  'folge-vakuum': (el) => folge(el, 'vakuum', zeile),
+  'folge-halskrause': (el) => folge(el, 'halskrause', zeile),
   'ekg-stillstand': (el) => ekgWahl(el, ['vf', 'vt', 'asystolie', 'pea'], 'Wähle einen Rhythmus. Grafik zu Übungszwecken künstlich erzeugt.'),
   'ekg-lernen': (el) => ekgWahl(el, ['sinus', 'brady', 'tachy', 'vhf', 'av3', 'ves', 'vt'], 'Wähle einen Rhythmus. Im EKG-Trainer kannst du dein Auge testen.'),
 };

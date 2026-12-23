@@ -37,7 +37,11 @@ Die Technik ist schwieriger, als sie aussieht. Am besten zu zweit: Eine Person h
 4. Kopf überstrecken, Mund leicht öffnen und zum Boden richten
 5. Atmung mindestens jede Minute prüfen, Wärme erhalten
 
-!! Seitenlage ist keine Endstation. Die Atmung kann jederzeit aussetzen, also bleibst du dabei.`,
+!! Seitenlage ist keine Endstation. Die Atmung kann jederzeit aussetzen, also bleibst du dabei.
+
+**Zwei Ausnahmen** nennen die Leitlinien 2025: Bei Schnappatmung wird reanimiert. Und nach einem Unfall drehst du die Person nicht in die Seitenlage, sondern hältst den Atemweg in Rückenlage mit dem Esmarch-Handgriff frei.
+
+?? Und wenn die verletzte Person erbricht? :: Dann geht der Atemweg vor der Wirbelsäule. Dreht sie mit mehreren Helfenden als Ganzes zur Seite, Kopf, Hals und Körper in einer Linie, und saugt ab. Bist du allein, dreh sie trotzdem: Ein verlegter Atemweg ist sicher tödlich, eine Wirbelsäulenverletzung nur möglich.`,
     fragen: [
       ['Wie misst du die Größe eines Guedel-Tubus ab?', ['Mundwinkel bis Ohrläppchen'], ['Nasenspitze bis Ohrläppchen', 'Kinn bis Kehlkopf', 'Nach Körpergewicht'], 'Nasenspitze bis Ohrläppchen gilt für den Wendl-Tubus.'],
       ['Was ist beim Verdacht auf einen Schädelbasisbruch ungünstig?', ['Wendl-Tubus'], ['Absaugen des Mundes', 'Sauerstoffmaske', 'Oberkörper leicht erhöht'], 'Ein Nasentubus kann bei Brüchen der Schädelbasis Schaden anrichten.'],
@@ -66,8 +70,8 @@ Eine einfache Maske braucht mindestens 5 Liter, sonst atmet die Person ihr eigen
 
 ## Wie viel?
 - **Lebensbedrohlich** (Schock, Reanimation, schweres Trauma, CO-Vergiftung): sofort maximal, 15 l/min mit Reservoir
-- **Sonst nach Messung**: Die deutsche S3-Leitlinie nennt 92 bis 96 % als Ziel. In vielen Lehrunterlagen steht 94 bis 98 %. Lerne die Vorgabe deiner Ausbildungsstätte.
-- **Bekannte schwere COPD** mit Risiko für CO2-Anstieg: Ziel 88 bis 92 %
+- **Sonst nach Messung**: Die Leitlinien 2025 für Erste Hilfe nennen 94 bis 98 % als Ziel, die deutsche S3-Leitlinie von 2021 nennt 92 bis 96 % und wird gerade überarbeitet. Lerne die Vorgabe deiner Ausbildungsstätte
+- **Bekannte schwere COPD** mit Risiko für CO2-Anstieg: Ziel 88 bis 92 %. Liegt der Wert darunter und besteht Atemnot, bekommt auch diese Person zuerst viel Sauerstoff
 
 Wer genug Sauerstoff im Blut hat, braucht keinen zusätzlichen. Auch nicht beim Herzinfarkt.
 
@@ -179,6 +183,8 @@ Vor Ort behandelst du alle gleich ernst.
 6. 12-Kanal-EKG, sobald verfügbar, möglichst innerhalb von 10 Minuten
 7. Medikamente vorbereiten: ASS, Gerinnungshemmer, Schmerzmittel gibt die dafür befugte Person
 
+Für die Erste Hilfe nennen die Leitlinien 2025 auch: der Person helfen, 150 bis 500 mg ASS zu kauen, außer bei Allergie, und ihr eigenes Nitrospray zu nehmen. Ob du das im Dienst anbieten darfst, regelt dein Standort.
+
 ?? Warum ist Nitrospray nicht harmlos? :: Es erweitert Gefäße und senkt den Blutdruck. Gefährlich wird es bei systolischen Werten unter etwa 100 mmHg, bei einem Infarkt der rechten Herzkammer und nach Potenzmitteln in den letzten 24 bis 48 Stunden. Außerdem ist Besserung nach Nitro kein Beweis, dass es das Herz war.
 
 ## Was noch hinter Brustschmerz steckt
@@ -238,7 +244,7 @@ Der Index täuscht bei Betablockern, Schwangeren und gut Trainierten. Er ergänz
 ?? Warum nicht einfach viel Infusion bei starker Blutung? :: Kristalloide Infusionen tragen keinen Sauerstoff, verdünnen die Gerinnungsfaktoren und kühlen aus. Ein steigender Druck kann außerdem frische Gerinnsel wieder wegdrücken. Bei unkontrollierter Blutung lässt man deshalb oft bewusst einen niedrigeren Druck zu (permissive Hypotension). Ausnahme: Schädel-Hirn-Trauma, da braucht das Gehirn Druck.
 
 ## Sepsis: der unterschätzte Schock
-Eine Infektion gerät außer Kontrolle. Verdächtig sind bei bestehendem Infekt: **Atemfrequenz ab 22, veränderte Bewusstseinslage, systolischer Blutdruck bis 100 mmHg** (qSOFA). Sepsis gehört zu den häufigen Todesursachen in Deutschland und ist zeitkritisch wie ein Infarkt.
+Eine Infektion gerät außer Kontrolle. Verdächtig sind bei bestehendem Infekt: **Atemfrequenz ab 22, veränderte Bewusstseinslage, systolischer Blutdruck bis 100 mmHg** (qSOFA). Zwei von drei Zeichen sind ein Alarm. Umgekehrt gilt das nicht: Ein unauffälliger qSOFA schließt eine Sepsis **nicht** aus, er übersieht viele. Die deutsche Leitlinie nennt seit 2025 deshalb den ausführlicheren Punktwert NEWS2 als Alternative. Sepsis gehört zu den häufigen Todesursachen in Deutschland und ist zeitkritisch wie ein Infarkt.
 
 !! Kalt, blass, nass, schnell: Diese vier Worte sind dein Schockalarm, lange bevor der Blutdruck fällt.`,
     fragen: [
@@ -251,7 +257,7 @@ Eine Infektion gerät außer Kontrolle. Verdächtig sind bei bestehendem Infekt:
       ['Definition Schock', 'Missverhältnis zwischen Sauerstoffangebot und Sauerstoffbedarf der Zellen.'],
       ['Vier Schockformen', 'Hypovolämisch, kardiogen, obstruktiv, distributiv.'],
       ['Schock-Index', 'Puls ÷ systolischer Blutdruck. Ab etwa 1,0 verdächtig.'],
-      ['qSOFA', 'Atemfrequenz ab 22, verändertes Bewusstsein, systolisch bis 100 mmHg.'],
+      ['qSOFA', 'Atemfrequenz ab 22, verändertes Bewusstsein, systolisch bis 100 mmHg. Unauffällig schließt er eine Sepsis nicht aus.'],
       ['Wann Beine nicht hochlagern?', 'Bei Herzproblem, Atemnot, Verletzung von Kopf, Brust, Bauch, Becken, Wirbelsäule.'],
     ],
   },
@@ -280,11 +286,11 @@ Plötzlicher Beginn **und** Problem bei A, B oder C, meist mit Hautzeichen. Dann
 1. Allergen entfernen: Infusion stoppen, Stachel seitlich wegkratzen
 2. **Adrenalin in den Muskel**, seitlicher Oberschenkel, durch die Kleidung möglich
 3. Notruf mit Notarzt
-4. Lagerung nach Hauptproblem: Atemnot sitzend, Kreislauf flach mit erhöhten Beinen. **Nicht aufstehen lassen**
+4. Grundsätzlich flach, bei Kreislaufschwäche Beine hoch. Bei schwerer Atemnot sitzend. **Nicht aufstehen oder herumlaufen lassen**
 5. Sauerstoff hoch dosiert
 6. Wirkt es nach 5 Minuten nicht: zweite Dosis
 
-Dosis in der ärztlichen Therapie: 0,01 mg pro kg, bei Erwachsenen höchstens **0,5 mg** intramuskulär. Autoinjektoren enthalten feste Dosen, meist 0,15, 0,3 oder 0,5 mg. Du unterstützt die Person bei ihrem eigenen Injektor. Darüber hinaus gilt, was deine Ärztliche Leitung freigibt.
+Dosis in der ärztlichen Therapie: 0,01 mg pro kg, bei Erwachsenen höchstens **0,5 mg** intramuskulär. Autoinjektoren enthalten feste Dosen, meist 0,15, 0,3 oder 0,5 mg. Seit 2025 gibt es in Deutschland auch ein Nasenspray (2 mg für Erwachsene und Kinder ab 30 kg), die Leitlinien nennen es als Ausweg, wenn kein Injektor da ist. Du unterstützt die Person bei ihrem eigenen Mittel. Darüber hinaus gilt, was deine Ärztliche Leitung freigibt.
 
 ?? Warum Adrenalin und nicht zuerst Antihistaminikum? :: Adrenalin wirkt gegen alle drei Probleme gleichzeitig: Es verengt Gefäße, öffnet Bronchien und stärkt das Herz, und zwar in Minuten. Antihistaminika und Kortison lindern Hautzeichen und wirken erst nach etwa 30 Minuten oder Stunden. Sie dürfen Adrenalin nicht verzögern.
 
@@ -326,7 +332,7 @@ Rund 80 bis 85 % der Schlaganfälle entstehen durch ein verschlossenes Gefäß (
 Ein auffälliger Punkt reicht für den Verdacht.
 
 ## Die entscheidende Frage
-**Wann war die Person zuletzt sicher ohne Beschwerden?** Das ist nicht dasselbe wie „Wann wurde sie gefunden?“. Eine Lyse (Auflösung des Gerinnsels) ist in der Regel innerhalb von 4,5 Stunden möglich, eine Katheterbehandlung in ausgewählten Fällen bis 24 Stunden. Notiere auch die Telefonnummer von Zeugen.
+**Wann war die Person zuletzt sicher ohne Beschwerden?** Das ist nicht dasselbe wie „Wann wurde sie gefunden?“. Eine Lyse (Auflösung des Gerinnsels) ist in der Regel innerhalb von 4,5 Stunden möglich, eine Katheterbehandlung in ausgewählten Fällen bis 24 Stunden. Auch wer später kommt, kann also noch profitieren. Notiere auch die Telefonnummer von Zeugen.
 
 ## Maßnahmen
 1. ABCDE, **Blutzucker messen**: Unterzuckerung kann einen Schlaganfall nachahmen
@@ -420,7 +426,7 @@ Maßnahmen: flach hinlegen, Beine hoch, ABCDE, Blutzucker, EKG. Auf Sturzverletz
 **Wach und schluckfähig:**
 1. 15 bis 20 g schnell verfügbarer Zucker: Traubenzucker, Saft, normale Cola (kein Light)
 2. Nach 15 Minuten erneut messen, bei Bedarf wiederholen
-3. Danach etwas Langanhaltendes essen, zum Beispiel Brot
+3. Geht es der Person besser, eine leichte Mahlzeit essen lassen, zum Beispiel Brot
 4. Ursache klären, nicht allein lassen
 
 **Bewusstseinsgetrübt:** Nichts in den Mund. Seitenlage, Notarzt. Glukose wird in die Vene gegeben, alternativ Glukagon (auch als Nasenspray).
@@ -507,9 +513,11 @@ Enge Pupillen, Bewusstlosigkeit, kaum Atmung. **Beatmung rettet das Leben**, nic
 ## Den Unfall lesen
 Energie steckt vor allem in der Geschwindigkeit: **E = ½ · m · v²**. Doppelte Geschwindigkeit bedeutet vierfache Energie. Schwere Verletzungen musst du auch ohne sichtbare Wunden vermuten bei:
 - Sturz aus mehr als 3 Metern
-- Fußgänger oder Radfahrer von Auto erfasst
-- Herausschleudern, eingeklemmten Personen, Tod eines Mitfahrers
-- starker Verformung des Fahrzeugs
+- Herausschleudern aus dem Fahrzeug
+- Verkehrsunfall mit gebrochenem Oberschenkel, Unterschenkel oder Oberarm
+- Fußgänger oder Radfahrer von Auto erfasst, eingeklemmten Personen, starker Verformung
+
+Die ersten drei stehen auch in der deutschen Leitlinie als Gründe, den **Schockraum** zu alarmieren. Noch wichtiger ist der Zustand: Probleme bei A, B oder C, GCS bis 12, instabiler Brustkorb oder instabiles Becken, Stich in Hals oder Rumpf, Tourniquet angelegt.
 
 Zwei Uhren laufen: höchstens etwa 10 Minuten am Einsatzort bei kritischen Verletzten, möglichst innerhalb einer Stunde in der Zielklinik.
 
@@ -577,7 +585,8 @@ Nach einer Kopfverletzung geht es der Person zunächst gut, Stunden später trü
 
 ## Wirbelsäule
 Verdacht bei passendem Mechanismus plus Schmerz über der Wirbelsäule, Taubheit, Lähmung, Bewusstseinsstörung oder ablenkender Verletzung.
-- Kopf achsengerecht mit den Händen stabilisieren
+- Wer wach ist, hält den Kopf selbst in der Lage, die bequem und stabil ist. **Niemanden in eine Position zwingen**
+- Bei Bewusstlosen Kopf und Hals mit den Händen stabilisieren
 - So wenig bewegen wie möglich: Schaufeltrage, Vakuummatratze, achsengerechtes Drehen (Log-Roll)
 - Halskrause nur nach örtlichem Konzept, sie wird heute zurückhaltender eingesetzt
 - Lebensrettende Maßnahmen gehen vor
@@ -587,11 +596,11 @@ Bei hoher Rückenmarksverletzung droht ein **neurogener Schock**: niedriger Druc
 ## Brustkorb
 | Verletzung | Erkennen | Maßnahme |
 | Rippenserienbruch | Schmerz, paradoxe Atembewegung | Sauerstoff, atemerleichternde Lagerung |
-| Offener Pneumothorax | saugende Wunde | Chest Seal mit Ventil oder zunächst offen lassen |
+| Offener Pneumothorax | saugende Wunde | **offen lassen**, nicht abkleben. Spezialverband mit Ventil nur nach Schulung |
 | Spannungspneumothorax | rascher Verfall, einseitig kein Atemgeräusch, gestaute Halsvenen, Schock | sofortige Entlastung durch Befugte |
 | Herzbeuteltamponade | Schock, gestaute Halsvenen, Atemgeräusch beidseits normal | rascher Transport |
 
-!! Beim Spannungspneumothorax dringt mit jedem Atemzug Luft ein und nicht mehr hinaus. Der Druck verschiebt Herz und Gefäße. Verschlechtert sich jemand nach dem Abkleben einer Brustwunde, öffne den Verband sofort.`,
+!! Beim Spannungspneumothorax dringt mit jedem Atemzug Luft ein und nicht mehr hinaus. Der Druck verschiebt Herz und Gefäße. Genau das kann ein dichter Verband auf einer Brustwunde auslösen, deshalb bleibt sie offen. Verschlechtert sich jemand mit Verband, öffne ihn sofort.`,
     fragen: [
       ['Was kannst du beim Schädel-Hirn-Trauma am ehesten verhindern?', ['Den Sekundärschaden durch Sauerstoffmangel und niedrigen Druck'], ['Den Primärschaden', 'Den Schädelbruch', 'Die Erinnerungslücke'], 'Der Aufprallschaden ist geschehen. Alles danach ist deine Aufgabe.'],
       ['Klare Flüssigkeit läuft nach einem Sturz aus dem Ohr. Was tust du?', ['Locker steril abdecken'], ['Gehörgang fest zustopfen', 'Ohr ausspülen', 'Ignorieren, das ist Schweiß'], 'Es kann Hirnwasser bei Schädelbasisbruch sein. Zustopfen fördert Infektion und Druckanstieg.'],
@@ -638,18 +647,77 @@ Material: Vakuumschiene, formbare Aluminiumschiene (SAM Splint), Dreiecktuch, Va
 - Bauchwunde mit austretendem Darm: feucht und steril abdecken, nicht zurückschieben, Knie anwinkeln
 
 ## Amputat
-Trocken in sterile Kompressen, wasserdichter Beutel, dieser in einen zweiten Beutel mit Wasser und Eis. Kein direkter Kontakt mit Eis, nicht abwaschen. Es fährt mit derselben Person mit.
+In sterile Kompressen oder ein sauberes Tuch wickeln, wasserdichter Beutel, dieser in einen zweiten Beutel mit Wasser und Eis. Kein direkter Kontakt mit Eis, nicht abwaschen. Mit Name und Uhrzeit beschriften, es fährt mit derselben Person mit. In deutschen Kursen lernst du die Kompresse meist trocken, die Leitlinien 2025 erlauben auch ein angefeuchtetes Tuch. Nie in Flüssigkeit einlegen.
 
 !! Eine dramatische Wunde zieht den Blick an. Erst xABCDE, dann Verbände.`,
     fragen: [
       ['Wofür steht DMS?', ['Durchblutung, Motorik, Sensibilität'], ['Druck, Messung, Schiene', 'Dokumentation, Medikation, Schmerz', 'Dislokation, Muskel, Schwellung'], 'Geprüft wird vor und nach jeder Schienung.'],
-      ['Wie transportierst du ein Amputat?', ['Trocken und steril verpackt, in zweitem Beutel mit Eiswasser'], ['Direkt auf Eis', 'In Kochsalzlösung eingelegt', 'Abgewaschen in Alufolie'], 'Direkter Eiskontakt erfriert das Gewebe, Wasser weicht es auf.'],
+      ['Wie transportierst du ein Amputat?', ['Steril eingewickelt im dichten Beutel, dieser in Eiswasser'], ['Direkt auf Eis', 'In Kochsalzlösung eingelegt', 'Abgewaschen in Alufolie'], 'Direkter Eiskontakt erfriert das Gewebe, Einlegen in Flüssigkeit weicht es auf.'],
       ['Ein Messer steckt im Oberschenkel. Was tust du?', ['Stecken lassen und polstern'], ['Vorsichtig herausziehen', 'Drehen und dann ziehen', 'Abbrechen'], 'Der Gegenstand dichtet möglicherweise ein Gefäß ab.'],
     ],
     karten: [
       ['PECH', 'Pause, Eis, Compression, Hochlagern.'],
       ['Was wird beim Schienen mit ruhiggestellt?', 'Beide angrenzenden Gelenke.'],
       ['Leitsymptom Kompartmentsyndrom', 'Unverhältnismäßig starker Schmerz, vor allem bei passiver Dehnung, harte Muskulatur.'],
+    ],
+  },
+  {
+    id: 'trauma-ruhe', titel: 'Ruhigstellen Schritt für Schritt', min: 10,
+    text: `
+Diese Handgriffe lernst du nur mit echten Geräten. Hier siehst du die Reihenfolge und den Grund dafür, damit du im Kurs auf das Wesentliche achten kannst. Alles gilt für ein Team, in dem **eine Person am Kopf das Kommando hat**.
+
+## Wer muss ruhiggestellt werden?
+Früher bekam fast jeder nach einem Unfall Halskrause und Brett. Heute wird abgewogen, denn auch Ruhigstellung schadet: Druckstellen, Schmerzen, erschwerte Atmung, höherer Hirndruck, verlorene Zeit.
+
+| Dafür spricht | Eher dagegen spricht |
+| Schmerz oder Druckschmerz über der Wirbelsäule | wach, klar, nüchtern, keine Schmerzen |
+| Taubheit, Kribbeln, Lähmung | bewegt sich frei und beschwerdefrei |
+| Bewusstlos nach Unfall | isolierte Stichverletzung |
+| Starke ablenkende Verletzung und passender Mechanismus | Zeitnot bei lebensbedrohlicher Blutung |
+
+!! Kritische Menschen werden schnell und schonend bewegt, nicht perfekt. Eine Blutung in den Bauch wartet nicht auf die Halskrause.
+
+## Zuerst: Kopf mit den Händen halten
+Das geht sofort und kostet nichts. Ausrichten in Mittelstellung nur, solange es ohne Schmerz und Widerstand möglich ist.
+
+## Helm abnehmen
+Bei Bewusstlosen muss der Helm runter: Ohne freien Atemweg geht nichts. Bei Wachen besprecht ihr es, meist gelingt es gemeinsam am besten.
+
+@@ folge-helm
+
+?? Und wenn ich allein bin? :: Bei einer bewusstlosen Person nimmst du den Helm auch allein ab: hinter dem Kopf knien, Visier öffnen, Kinnriemen lösen, Helm mit beiden Händen seitlich fassen, über die Nase kippen und langsam abziehen, den Kopf dabei mit den Fingern abstützen und nicht fallen lassen. Dann Atmung prüfen.
+
+## Schaufeltrage
+Sie lässt sich längs teilen und nimmt Menschen mit wenig Bewegung auf.
+
+@@ folge-schaufeltrage
+
+## Vakuummatratze
+Eine Matte voller Kügelchen. Saugt man die Luft ab, wird sie hart und behält ihre Form.
+
+@@ folge-vakuum
+
+## Halskrause
+Ob sie verwendet wird, regelt dein örtliches Konzept. Sie ergänzt das Halten mit den Händen, ersetzt es nicht.
+
+@@ folge-halskrause
+
+## Beckenschlinge
+Bei Verdacht auf instabilen Beckenbruch gehört sie früh angelegt. Taschen leeren, Schlinge unter den Kniekehlen durchschieben und bis auf Höhe der großen Rollhügel hochziehen, dann schließen. Knie leicht zusammenbinden, Uhrzeit notieren.
+
+## Nach jedem Schritt
+DMS an allen vier Gliedmaßen, Atmung, Schmerz. Danach zudecken.`,
+    fragen: [
+      ['Motorradfahrer, bewusstlos, Helm auf. Was tust du?', ['Helm achsengerecht abnehmen und Atmung prüfen'], ['Helm auflassen, bis der Notarzt kommt', 'Nur das Visier schließen', 'Helm ruckartig abziehen'], 'Unter dem Helm kannst du weder die Atmung sicher prüfen noch den Atemweg freihalten.'],
+      ['Wozu dient die Schaufeltrage vor allem?', ['Umlagern mit wenig Bewegung'], ['Langer Transport im Fahrzeug', 'Anheben des Oberkörpers', 'Kühlen von Verbrennungen'], 'Auf ihr liegt man hart. Für den Transport folgt meist die Vakuummatratze.'],
+      ['Warum bleibt beim Anmodellieren der Vakuummatratze der Scheitel frei?', ['Die Matte wird beim Absaugen kürzer und könnte den Kopf stauchen'], ['Damit die Person sprechen kann', 'Weil dort das Ventil sitzt', 'Damit Regen ablaufen kann'], 'Druck von oben auf die Halswirbelsäule soll unbedingt vermieden werden.'],
+      ['Wer gibt beim Umlagern die Kommandos?', ['Die Person am Kopf'], ['Die ranghöchste Person', 'Die Person an den Füßen', 'Alle gleichzeitig'], 'Sie spürt jede Bewegung zuerst und kann sofort stoppen.'],
+    ],
+    karten: [
+      ['Wer hat beim Umlagern das Kommando?', 'Die Person am Kopf.'],
+      ['Nachteile der Halskrause', 'Druckstellen, Schmerzen, erschwerter Atemweg, möglicher Anstieg des Hirndrucks, trügerische Sicherheit.'],
+      ['Vakuummatratze: Reihenfolge der Gurte', 'Brustkorb, Becken und Beine, zuletzt der Kopf.'],
+      ['Helmabnahme: Grundregel', 'Bei Bewusstlosen immer. Am besten zu zweit, eine Person hält durchgehend den Kopf.'],
     ],
   },
   {
@@ -672,8 +740,8 @@ Tippe die Körperteile an. Schnelle Alternative: Die **Handfläche der betroffen
 ## Maßnahmen
 1. **Eigenschutz**, Flammen löschen, aus der Gefahr bringen
 2. Kleidung und Schmuck entfernen, Festgeklebtes belassen
-3. Kleine Verbrennungen sofort etwa **10 Minuten** mit handwarmem Leitungswasser kühlen. Manche Quellen nennen bis zu 20 Minuten
-4. Große Flächen, Säuglinge und Bewusstlose **nicht** kühlen: Unterkühlung droht
+3. Kleine Verbrennungen sofort etwa **10 Minuten** mit handwarmem Leitungswasser kühlen, vor allem gegen den Schmerz. International findest du auch 20 Minuten
+4. **Nicht** kühlen bei mehr als 10 % der Körperoberfläche, bei Säuglingen, bei Kindern an Kopf und Rumpf und bei Bewusstlosen: Unterkühlung droht
 5. Locker, steril und trocken abdecken
 6. Wärme erhalten
 7. Kein Eis, keine Salben, kein Mehl, kein Öl
@@ -699,7 +767,7 @@ Die Haut zeigt oft nur kleine Marken, der Schaden liegt innen. Herzrhythmusstör
       ['Neunerregel: Kopf, Arm, Bein, Rumpf', 'Kopf 9, je Arm 9, je Bein 18, Rumpf vorn 18, hinten 18, Genital 1 %.'],
       ['Handflächenregel', 'Handfläche der Person mit Fingern entspricht etwa 1 % der Körperoberfläche.'],
       ['Zeichen eines Inhalationstraumas', 'Feuer im geschlossenen Raum, Ruß in Mund oder Nase, versengte Nasenhaare, Heiserkeit.'],
-      ['Welche Verbrennungen nicht kühlen?', 'Große Flächen, Säuglinge, Bewusstlose. Hier droht Unterkühlung.'],
+      ['Welche Verbrennungen nicht kühlen?', 'Mehr als 10 % der Körperoberfläche, Säuglinge, Kinder an Kopf und Rumpf, Bewusstlose. Hier droht Unterkühlung.'],
     ],
   },
   ],
@@ -719,7 +787,7 @@ Die Haut zeigt oft nur kleine Marken, der Schaden liegt innen. Herzrhythmusstör
 
 Der Unterschied ist das **Gehirn**. Wer bei Hitze verwirrt ist, hat einen Hitzschlag, bis das Gegenteil bewiesen ist. Bei Läufern ist die Haut dabei oft noch schweißnass.
 
-Beim Hitzschlag durch Anstrengung ist Eintauchen in kaltes Wasser (1 bis 26 °C) bis zum Hals am wirksamsten, bis die Kerntemperatur unter 39 °C liegt. Alternativen: nasse Tücher und Ventilator, Eisbeutel an Hals, Achseln und Leisten. **Erst kühlen, dann transportieren.**
+Beim Hitzschlag durch Anstrengung ist Eintauchen in kaltes Wasser (1 bis 26 °C) bis zum Hals am wirksamsten, bis die Kerntemperatur unter 39 °C liegt. Alternativen: nasse Tücher und Ventilator, Eisbeutel an Hals, Achseln und Leisten. **Erst kühlen, dann transportieren.** Ohne Kerntemperatur kühlst du 15 Minuten oder bis die Person wieder klar ist, je nachdem, was zuerst eintritt.
 
 **Sonnenstich**: Kopfschmerz, Nackensteife, heißer roter Kopf bei normaler Körpertemperatur. Kopf kühlen, Oberkörper hoch.
 
@@ -733,11 +801,11 @@ Nasse Kleidung entfernen, isolieren (auch zum Boden), Rumpf wärmen. Wer wach is
 
 ?? Was ist der Bergungstod? :: In Armen und Beinen steht kaltes, saures Blut. Bei heftiger Bewegung oder Reiben strömt es zum Herzen. Das unterkühlte Herz ist extrem reizbar und kann ins Kammerflimmern fallen. Deshalb nicht reiben, nicht aufstellen, nicht laufen lassen.
 
-„Niemand ist tot, solange er nicht warm und tot ist“: Kälte schützt das Gehirn. Menschen haben nach langer Reanimation in Unterkühlung gesund überlebt.
+Bei stark Unterkühlten sind Atmung und Puls kaum zu spüren: Prüfe bis zu **eine Minute** lang. „Niemand ist tot, solange er nicht warm und tot ist“: Kälte schützt das Gehirn. Menschen haben nach langer Reanimation in Unterkühlung gesund überlebt.
 
 ## Ertrinken
 Das Problem ist Sauerstoffmangel, nicht Wasser in der Lunge.
-- Eigenschutz: Reichen und werfen vor Hinschwimmen
+- Eigenschutz: Reichen und werfen. Ins Wasser gehen nur Menschen, die Wasserrettung gelernt haben
 - Bei Atemstillstand mit **5 Beatmungen** beginnen, dann 30 zu 2
 - Kein Wasser herausdrücken
 - Immer in die Klinik, Verschlechterung ist noch nach Stunden möglich
@@ -788,7 +856,7 @@ Zeichen: Wehen alle zwei Minuten, Pressdrang, Köpfchen sichtbar. Dann bleibt ih
 4. Nach dem Kopf dreht sich das Kind, die Schultern folgen
 5. **Abtrocknen, wärmen, auf den Bauch der Mutter**
 6. Geburtszeit notieren
-7. Nabelschnur frühestens nach einer Minute abklemmen, es eilt nicht
+7. Nabelschnur frühestens nach einer Minute abklemmen, es eilt nicht. Ausnahme: Das Kind muss reanimiert werden
 
 ?? Was ist der APGAR-Wert? :: Er beschreibt den Zustand des Neugeborenen nach 1, 5 und 10 Minuten: Atmung, Puls, Grundtonus, Aussehen, Reflexe, jeweils 0 bis 2 Punkte. 7 bis 10 gilt als gut. Er dokumentiert, entscheidet aber nicht über den Beginn einer Beatmung. Dafür zählen Atmung und Herzfrequenz (unter 100 pro Minute: beatmen).
 
