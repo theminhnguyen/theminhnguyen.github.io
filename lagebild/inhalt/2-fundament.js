@@ -3,6 +3,93 @@ export default [
   id: 'koerper', titel: 'Der Körper', kurz: 'Anatomie und Physiologie, so weit du sie zum Verstehen brauchst',
   lektionen: [
   {
+    id: 'koerper-skelett', titel: 'Das Skelett', min: 6,
+    text: `
+Rund 206 Knochen tragen dich, schützen Organe und bilden Blut. Du musst nicht alle kennen. Wichtig sind die, die du tastest, schienst oder bei denen ein Bruch gefährlich wird.
+
+@@ skelett
+
+## Drei Aufgaben, drei Denkfragen
+| Aufgabe | Frage bei einem Bruch |
+| Stütze | Was kann die Person nicht mehr tragen oder bewegen? |
+| Schutz | Welches Organ liegt darunter? |
+| Blutbildung | Wie viel Blut kann hier verschwinden? |
+
+Knochen sind durchblutet. Deshalb blutet ein Bruch auch dann, wenn die Haut heil ist.
+
+## Die Wirbelsäule
+Von oben nach unten: **7** Halswirbel, **12** Brustwirbel, **5** Lendenwirbel, dann Kreuzbein und Steißbein. Im Wirbelkanal läuft das Rückenmark. Es endet etwa auf Höhe des ersten oder zweiten Lendenwirbels.
+
+!! Je höher das Rückenmark verletzt ist, desto mehr fällt aus. Oberhalb von C4 ist die eigene Atmung bedroht, weil der Zwerchfellnerv aus C3 bis C5 kommt.
+
+## Lagebegriffe
+Im Protokoll und am Funk brauchst du Wörter, die alle gleich verstehen. Rechts und links gelten immer **aus Sicht der betroffenen Person**.
+
+| Begriff | Bedeutung | Beispiel |
+| proximal | näher am Rumpf | Bruch am proximalen Unterarm: nahe dem Ellenbogen |
+| distal | weiter weg vom Rumpf | Durchblutung distal der Verletzung prüfen |
+| medial | zur Mitte hin | Innenknöchel |
+| lateral | zur Seite hin | Außenknöchel |
+| ventral | bauchwärts, vorn | Brustwand vorn |
+| dorsal | rückenwärts, hinten | Handrücken |
+
+?? Warum brechen Kinderknochen anders? :: Sie sind biegsamer und haben eine kräftige Knochenhaut. Oft knicken sie nur ein wie ein junger Zweig (Grünholzbruch). Außerdem gibt es Wachstumsfugen. Eine Verletzung dort kann das Wachstum stören, deshalb gehören schmerzhafte Schwellungen an Gelenken bei Kindern geröntgt. Und: Sind bei einem Kind Rippen gebrochen, war die Gewalt sehr groß.`,
+    fragen: [
+      ['Was bedeutet distal?', ['Weiter vom Rumpf entfernt'], ['Näher am Rumpf', 'Zur Körpermitte hin', 'Auf der Rückseite'], 'Beim Prüfen von DMS schaust du immer distal der Verletzung, also an Fingern oder Zehen.'],
+      ['Untere Rippen auf der linken Seite sind gebrochen. Welches Organ kann bluten?', ['Milz'], ['Leber', 'Blinddarm', 'Harnblase'], 'Links unter den Rippen liegt die Milz, rechts die Leber.'],
+      ['Wie viele Halswirbel hat ein Mensch?', ['7'], ['5', '10', '12'], '7 Halswirbel, 12 Brustwirbel, 5 Lendenwirbel.'],
+    ],
+    karten: [
+      ['Wirbelsäule: Zahl der Wirbel', '7 Halswirbel, 12 Brustwirbel, 5 Lendenwirbel, dazu Kreuzbein und Steißbein.'],
+      ['Proximal und distal', 'Proximal: näher am Rumpf. Distal: weiter weg.'],
+      ['Medial und lateral', 'Medial: zur Mitte. Lateral: zur Seite.'],
+      ['Unterarm: welcher Knochen auf der Daumenseite?', 'Speiche (Radius). Dort tastest du den Radialispuls.'],
+      ['Woher kommt der Nerv für das Zwerchfell?', 'Aus dem Halsmark, C3 bis C5.'],
+    ],
+  },
+  {
+    id: 'koerper-organe', titel: 'Organe in Brust und Bauch', min: 6,
+    text: `
+Wer weiß, was wo liegt, kann Schmerzen und Verletzungen deuten. Tippe dich durch beide Ebenen. Die zweite liegt hinter der ersten.
+
+@@ organe
+
+## Feste und hohle Organe
+| | Beispiele | Bei Verletzung |
+| Feste Organe | Leber, Milz, Nieren | bluten stark, schnell Schock |
+| Hohlorgane | Magen, Darm, Blase | Inhalt tritt aus, Bauchfell entzündet sich über Stunden |
+
+Das erklärt, warum nach einem Aufprall zwei Zeitfenster gefährlich sind: Minuten für die Blutung, Stunden für die Entzündung.
+
+## Die vier Quadranten
+Denk dir ein Kreuz durch den Nabel.
+| Quadrant | Was liegt dort? |
+| rechts oben | Leber, Gallenblase |
+| links oben | Magen, Milz |
+| rechts unten | Blinddarm mit Wurmfortsatz |
+| links unten | letzter Teil des Dickdarms |
+
+Bei Frauen kommen unten beidseits Eierstock und Eileiter dazu. Hinten liegen Nieren, Bauchspeicheldrüse, Aorta und Hohlvene.
+
+## Das Zwerchfell wandert
+Beim Ausatmen steigt es bis etwa auf Höhe der Brustwarzen. Eine Stichwunde an der unteren Brustwand kann deshalb Lunge **und** Leber oder Milz treffen.
+
+!! Schmerz sitzt nicht immer dort, wo das Problem ist. Die Milz kann in die linke Schulter ausstrahlen, die Gallenblase in die rechte, der Herzinfarkt in den Oberbauch.
+
+?? Warum tut bei der Milz die Schulter weh? :: Blut im Bauch reizt das Zwerchfell. Dessen Nerv kommt aus dem Halsmark, wo auch das Gefühl der Schulterhaut ankommt. Das Gehirn kann die Herkunft nicht auseinanderhalten und meldet Schulterschmerz. Man nennt das übertragenen Schmerz.`,
+    fragen: [
+      ['Welche Organe bluten bei einem stumpfen Bauchtrauma besonders stark?', ['Leber', 'Milz'], ['Magen', 'Harnblase'], 'Feste Organe sind sehr gut durchblutet. Hohlorgane machen eher durch austretenden Inhalt Probleme.'],
+      ['Fahrradlenker in den linken Oberbauch, jetzt Schmerz in der linken Schulter. Woran denkst du?', ['Verletzung der Milz'], ['Schlüsselbeinbruch rechts', 'Blinddarmentzündung', 'Muskelkater'], 'Blut unter dem Zwerchfell macht übertragenen Schmerz in der Schulter.'],
+      ['Warum landen verschluckte Fremdkörper eher in der rechten Lunge?', ['Der rechte Hauptbronchus verläuft steiler'], ['Die rechte Lunge ist kleiner', 'Das Herz drückt sie dorthin', 'Links gibt es keine Bronchien'], 'Der steilere und weitere Weg nach rechts ist der direkte.'],
+    ],
+    karten: [
+      ['Feste Organe im Bauch und ihre Gefahr', 'Leber, Milz, Nieren. Bei Verletzung starke Blutung.'],
+      ['Hohlorgane und ihre Gefahr', 'Magen, Darm, Blase. Austretender Inhalt entzündet das Bauchfell über Stunden.'],
+      ['Schmerz in der linken Schulter nach Bauchtrauma', 'Hinweis auf eine Milzverletzung (übertragener Schmerz).'],
+      ['Was liegt hinter dem Magen?', 'Bauchspeicheldrüse, davor und daneben große Gefäße.'],
+    ],
+  },
+  {
     id: 'koerper-atmung', titel: 'Atmung und Gasaustausch', min: 7,
     text: `
 Fast jeder lebensbedrohliche Notfall endet gleich: Zellen bekommen zu wenig Sauerstoff. Wenn du den Weg des Sauerstoffs kennst, verstehst du, wo er unterbrochen sein kann.
@@ -407,7 +494,7 @@ In Deutschland erleiden jedes Jahr deutlich über 50 000 Menschen außerhalb ein
 | Tiefe | mindestens 5 cm, höchstens 6 cm |
 | Frequenz | 100 bis 120 pro Minute |
 | Entlastung | nach jedem Druck vollständig |
-| Unterlage | hart, wenn ohne Zeitverlust möglich |
+| Unterlage | fest. Liegt jemand im Bett: dort beginnen und tiefer drücken, nicht erst umlagern |
 | Verhältnis | 30 Kompressionen zu 2 Beatmungen |
 | Pausen | so kurz wie möglich, unter 10 Sekunden |
 | Wechsel | alle 2 Minuten |
@@ -469,7 +556,7 @@ Wer nur die Erwachsenenreanimation gelernt hat, macht 5 Beatmungen und dann 30 z
 Kinderpads oder Kindermodus verwenden, wenn vorhanden. Sonst die normalen Pads. Bei Kindern unter 25 kg klebt eins vorn auf die Brust und eins auf den Rücken, damit sie sich nicht berühren.
 
 ## Neugeborene direkt nach der Geburt
-Eigene Regeln: abtrocknen, wärmen, stimulieren. Atmet das Kind nicht, zuerst 5 Beatmungen. Falls danach Herzdruckmassage nötig ist, im Verhältnis **3 zu 1**.
+Eigene Regeln: abtrocknen, wärmen, stimulieren. Atmet das Kind nicht, zuerst 5 Beatmungen. Bleibt die Herzfrequenz trotz 30 Sekunden guter Beatmung unter 60, folgt Herzdruckmassage im Verhältnis **3 zu 1**. Muss reanimiert werden, wird innerhalb von 30 Sekunden abgenabelt.
 
 ## Fremdkörper im Atemweg
 | Situation | Vorgehen |

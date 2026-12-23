@@ -4,6 +4,7 @@ import m3 from './inhalt/3-notfaelle.js';
 import m4 from './inhalt/4-einsatz.js';
 import m5 from './inhalt/5-katastrophe.js';
 import FAELLE from './inhalt/faelle.js';
+import { PRUEFSTAND, GRAD, PRUEFDATUM } from './inhalt/pruefstand.js';
 import { abkuerzungen, quellen } from './inhalt/nachschlagen.js';
 import { setzen, zeile, esc } from './text.js';
 import { karteZeichnen, zeichen } from './karte.js';
@@ -106,11 +107,17 @@ const ergebnis = (a) => {
   return `<h3>${gut} von ${a.length} richtig</h3>${schlecht.length ? `<p>Diese Lektionen lohnen einen zweiten Blick:</p><ul>${[...new Set(schlecht.map((x) => x.l))].map((l) => `<li><a href="#/lektion/${l.id}">${l.titel}</a></li>`).join('')}</ul>` : '<p>Alles richtig.</p>'}<button type="button" class="knopf zweit">Noch einmal</button>`;
 };
 
+// Zeigt offen, was an Quellen abgeglichen ist und was nicht.
+function pruefstand(id) {
+  const p = PRUEFSTAND[id]; if (!p) return '';
+  return `<details class="tiefer pruefstand grad-${p.grad}"><summary>Prüfstand: ${GRAD[p.grad]}</summary>${p.ok ? `<p><strong>Abgeglichen:</strong> ${zeile(p.ok)}</p>` : ''}${p.offen ? `<p><strong>Nicht abgeglichen:</strong> ${zeile(p.offen)}</p>` : ''}${p.q?.length ? `<ul>${p.q.map((k) => `<li><a href="${esc(quellen[k][2])}" target="_blank" rel="noopener">${quellen[k][0]}</a></li>`).join('')}</ul>` : ''}<p class="klein">Stand ${PRUEFDATUM}, abgeglichen von einer KI, nicht von einer Ausbildungskraft.</p></details>`;
+}
+
 const REIZ = [[3, 'Reizt mich'], [2, 'Ist in Ordnung'], [1, 'Eher nicht meins']];
 function lektionZeigen(id) {
   const l = lektion(id); if (!l) return nichtDa();
   const i = LEKTIONEN.indexOf(l), n = LEKTIONEN[i + 1];
-  inhalt.innerHTML = `<article class="huelle">${kopf(`modul/${l.modul.id}`, l.modul.titel, l.titel)}<div class="lesetext">${setzen(l.text)}</div>
+  inhalt.innerHTML = `<article class="huelle">${kopf(`modul/${l.modul.id}`, l.modul.titel, l.titel)}<div class="lesetext">${setzen(l.text)}</div>${pruefstand(id)}
     <section class="pruefstein"><h2>Sitzt es?</h2><div class="frage"></div></section>
     <section class="reiz"><h2>Wie war dieses Thema für dich?</h2><p>Nicht, ob du es konntest, sondern ob du mehr davon willst. Das fließt in dein Lagebild ein.</p><div class="wahl" role="group" aria-label="Interesse">${REIZ.map(([w, t]) => `<button type="button" class="chip" data-w="${w}" aria-pressed="${stand.reiz[id] === w}">${t}</button>`).join('')}</div></section>
     <footer class="fuss">${n ? `<a class="weiter" href="#/lektion/${n.id}">${zeichen(n.modul.id, 46)}<span><small>Als Nächstes</small><strong>${n.titel}</strong><small>${n.modul.titel}, ${n.min} Minuten</small></span></a>` : `<a class="weiter" href="#/fuermich">${zeichen('entschluss', 46)}<span><small>Letzte Lektion geschafft</small><strong>Dein Entschluss</strong></span></a>`}</footer></article>`;
@@ -239,7 +246,7 @@ const glatt = (s) => s.toLowerCase().replace(/\*\*/g, '');
 function nachschlagen() {
   inhalt.innerHTML = `<div class="huelle">${kopf(null, '', 'Nachschlagen')}<label class="suche"><span>Wonach suchst du?</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Tourniquet, GCS, Schock"></label><div class="treffer"></div></div>`;
   const ein = inhalt.querySelector('input'), aus = inhalt.querySelector('.treffer');
-  const ruhe = `<h2>Abkürzungen</h2><dl class="abk">${abkuerzungen.map(([a, b]) => `<div><dt>${zeile(a)}</dt><dd>${zeile(b)}</dd></div>`).join('')}</dl><h2>Quellen und Stand</h2><p>Zusammengestellt im Dezember 2026. Wo Quellen sich unterscheiden, steht es in der Lektion. Links öffnen sich nur mit Netz.</p><ul class="quellen">${quellen.map(([n, t, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${n}</a><span>${t}</span></li>`).join('')}</ul>`;
+  const ruhe = `<h2>Abkürzungen</h2><dl class="abk">${abkuerzungen.map(([a, b]) => `<div><dt>${zeile(a)}</dt><dd>${zeile(b)}</dd></div>`).join('')}</dl><h2>Quellen und Stand</h2><p>Zusammengestellt im Dezember 2026. Am Ende jeder Lektion steht, was davon an Quellen abgeglichen ist: ${Object.entries(GRAD).map(([g, n]) => `${LEKTIONEN.filter((l) => PRUEFSTAND[l.id]?.grad === g).length} ${n}`).join(', ')}. Links öffnen sich nur mit Netz.</p><ul class="quellen">${Object.values(quellen).map(([n, t, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${n}</a><span>${t}</span></li>`).join('')}</ul>`;
   const suchen = () => {
     suchwort = ein.value; const q = glatt(suchwort.trim());
     if (q.length < 2) { aus.innerHTML = ruhe; return; }
@@ -294,7 +301,7 @@ function fuermich() {
     <section><h2>Nächste Schritte</h2>${haken('s', SCHRITTE)}</section>
     <section><h2>Notizen</h2><textarea rows="6" aria-label="Notizen" placeholder="Was ist dir aufgefallen? Was willst du noch wissen?"></textarea></section>
     <section class="entschluss"><h2>Dein Entschluss</h2><div class="wahl" role="group" aria-label="Entschluss">${ENTSCHLUSS.map(([k, t]) => `<button type="button" class="chip" data-e="${k}" aria-pressed="${stand.entschluss === k}">${t}</button>`).join('')}</div><p class="antwort-e" aria-live="polite">${ANTWORT[stand.entschluss] || ''}</p></section>
-    <section class="einstellungen"><h2>App und Daten</h2><p class="netz"></p><fieldset class="thema"><legend>Darstellung</legend><div>${[['auto', 'Wie das Gerät'], ['hell', 'Tag'], ['dunkel', 'Nacht']].map(([k, t]) => `<label><input type="radio" name="thema" value="${k}" ${stand.thema === k ? 'checked' : ''}><span>${t}</span></label>`).join('')}</div></fieldset><p>Dein Lernstand liegt nur in diesem Browser. Wer die Browserdaten löscht, löscht auch ihn. Sichere ihn ab und zu als Datei.</p><div class="reihe"><button type="button" class="knopf zweit" data-t="sichern">Lernstand sichern</button><label class="knopf zweit datei">Sicherung laden<input type="file" accept="application/json,.json"></label><button type="button" class="knopf warn" data-t="loeschen">Alles löschen</button></div></section></div>`;
+    <section class="einstellungen"><h2>App und Daten</h2><p class="netz"></p><fieldset class="thema"><legend>Darstellung</legend><div>${[['auto', 'Wie das Gerät'], ['hell', 'Tag'], ['dunkel', 'Nacht']].map(([k, t]) => `<label><input type="radio" name="thema" value="${k}" ${stand.thema === k ? 'checked' : ''}><span>${t}</span></label>`).join('')}</div></fieldset><p>Dein Lernstand liegt nur in diesem Browser. Wer die Browserdaten löscht, löscht auch ihn. Sichere ihn ab und zu als Datei.</p><div class="reihe"><button type="button" class="knopf zweit" data-t="sichern">Lernstand sichern</button><label class="knopf zweit datei">Sicherung laden<input type="file" accept="application/json,text/plain,.json,.txt"></label><button type="button" class="knopf warn" data-t="loeschen">Alles löschen</button></div></section></div>`;
   profil();
   const notiz = inhalt.querySelector('textarea'); notiz.value = stand.notizen; notiz.oninput = () => { stand.notizen = notiz.value; sichern(); };
   netzstatus();
@@ -315,10 +322,13 @@ function fuermich() {
 }
 const mittel = (a) => a.reduce((x, y) => x + y, 0) / a.length;
 async function sicherungSpeichern() {
-  const name = `lagebild-${new Date().toISOString().slice(0, 10)}.json`, datei = new File([alsText()], name, { type: 'application/json' });
-  // In der installierten iPhone-App funktioniert nur das Teilen-Menü zuverlässig
-  if (matchMedia('(pointer: coarse)').matches && navigator.canShare?.({ files: [datei] })) { try { await navigator.share({ files: [datei] }); return; } catch (e) { if (e.name === 'AbortError') return; } }
-  const a = document.createElement('a'); a.href = URL.createObjectURL(datei); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+  const name = `lagebild-${new Date().toISOString().slice(0, 10)}`, text = alsText(), datei = new File([text], `${name}.json`, { type: 'application/json' });
+  // In der installierten iPhone-App funktioniert nur das Teilen-Menü zuverlässig. Manche Geräte teilen kein JSON, dann als Textdatei.
+  if (matchMedia('(pointer: coarse)').matches && navigator.canShare) {
+    const teilbar = [datei, new File([text], `${name}.txt`, { type: 'text/plain' })].find((f) => navigator.canShare({ files: [f] }));
+    if (teilbar) { try { await navigator.share({ files: [teilbar] }); return; } catch (e) { if (e.name === 'AbortError') return; } }
+  }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(datei); a.download = datei.name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
   hinweis('Lernstand gesichert');
 }
 function profil() {
@@ -359,7 +369,7 @@ wechseln();
 function netzstatus() {
   const el = document.querySelector('.netz'); if (!el) return;
   const installiert = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
-  el.textContent = `${offlineBereit ? 'Alles ist gespeichert, die App funktioniert ohne Netz.' : 'Die App ist noch nicht für den Betrieb ohne Netz gespeichert. Öffne sie einmal mit Verbindung.'}${installiert ? '' : ' Zum Installieren: am iPhone in Safari „Teilen“ und „Zum Home-Bildschirm“, bei Android im Browsermenü „App installieren“.'}`;
+  el.textContent = `${offlineBereit ? 'Alles ist gespeichert, die App funktioniert ohne Netz.' : 'Die App ist noch nicht für den Betrieb ohne Netz gespeichert. Öffne sie einmal mit Verbindung.'}${installiert ? '' : ' Zum Installieren: am iPhone in Safari „Teilen“ und „Zum Home-Bildschirm“ (die installierte App beginnt dort mit eigenem, leerem Lernstand: vorher hier sichern, dann in der App laden), bei Android im Browsermenü „App installieren“.'}`;
 }
 if ('serviceWorker' in navigator) {
   const hatte = !!navigator.serviceWorker.controller; let laedt = false;

@@ -10,12 +10,26 @@ export const abkuerzungen = [
 ['RR','Blutdruck, nach Riva-Rocci'],['RS','Rettungssanitäterin, Rettungssanitäter'],['RTH','Rettungstransporthubschrauber'],['RTW','Rettungswagen'],['SHT','Schädel-Hirn-Trauma'],['SK','Sichtungskategorie'],['SpO2','Sauerstoffsättigung, gemessen per Pulsoxymeter'],['STEMI','Herzinfarkt mit ST-Hebung im EKG'],
 ['TETRA','Funkstandard des BOS-Digitalfunks'],['THW','Technisches Hilfswerk'],['TIA','Transitorische ischämische Attacke'],['TMO','Trunked Mode Operation, Funk über das Netz'],['UE','Unterrichtseinheit, 45 Minuten'],['UHS','Unfallhilfsstelle'],['VF','Kammerflimmern (ventricular fibrillation)'],['VU','Verkehrsunfall'],['ZSKG','Zivilschutz- und Katastrophenhilfegesetz'],
 ];
-export const quellen = [
-['European Resuscitation Council Guidelines 2025','Reanimation, Kinder, Erste Hilfe, besondere Umstände','https://www.resuscitationjournal.com/article/S0300-9572(25)00282-5/fulltext'],
-['GRC: Kurzfassung der Leitlinien 2025 (deutsch)','Notfall + Rettungsmedizin','https://link.springer.com/article/10.1007/s10049-025-01642-0'],
-['Sichtungs-Konsensus-Konferenzen und Glossar Sichtung','Sichtungskategorien, Vorsichtung','https://link.springer.com/article/10.1007/s10049-025-01547-y'],
-['BBK: Medizinische Task Force','Teileinheiten, Fahrzeuge, Stärke','https://www.bbk.bund.de/DE/Themen/Gesundheitlicher-Bevoelkerungsschutz/Sanitaetsdienst/MTF/Teileinheiten-Leistungen-Fahrzeuge/teileinheiten-leistungen-fahrzeuge_node.html'],
-['Ausbildungs- und Prüfungsverordnung Rettungssanitäter NRW','Umfang und Prüfung, Fassung von 2022','https://recht.nrw.de/lrgv/rechtsverordnung/04052022-ausbildungs-und-pruefungsverordnung-fuer-rettungssanitaeterinnen-und/'],
-['Malteser: Einstieg im Katastrophenschutz (Stuttgart)','Ausbildungsstufen im Ehrenamt','https://www.malteser.de/standorte/stuttgart/katastrophenschutz/dein-einstieg-bei-uns.html'],
-['Malteser Bildungszentrum Rheinland','Lehrgänge Rettungsdienst und Katastrophenschutz','https://www.malteser-bildungszentrum-rheinland.de/hauptmenue/rettungsdienst/ausbildung.html'],
-];
+// Schlüssel werden in pruefstand.js verwendet
+export const quellen = {
+grc: ['GRC: Reanimation 2025, Leitlinien kompakt', 'Reanimation, Kinder, Neugeborene, Erste Hilfe. Im Original gelesen', 'https://www.grc-org.de/files/Contentpages/document/260429_TB_Reanimation.pdf'],
+erc: ['European Resuscitation Council Guidelines 2025', 'Kurzfassung auf Englisch', 'https://www.resuscitationjournal.com/article/S0300-9572(25)00282-5/fulltext'],
+kurz: ['Kurzfassung der Leitlinien 2025 auf Deutsch', 'Notfall + Rettungsmedizin', 'https://link.springer.com/article/10.1007/s10049-025-01642-0'],
+nrw: ['Ausbildungsverordnung Rettungssanitäter NRW', 'Fassung seit 2. Dezember 2026. Im Original gelesen', 'https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungs-und-pruefungsverordnung-fuer-rettungssanitaeterinnen-und/'],
+ana: ['S2k-Leitlinie Anaphylaxie, Update 2021', 'Adrenalin, Lagerung. Im Original gelesen', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7878028/'],
+epi: ['S2k-Leitlinie Status epilepticus', 'Fünf-Minuten-Grenze. Im Original gelesen', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8484257/'],
+poly: ['Präklinische Polytraumaversorgung', 'Fachartikel zur S3-Leitlinie: Blutstillung, Schockraumkriterien. Im Original gelesen', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10682197/'],
+sepsis: ['S3-Leitlinie Sepsis, Update 2025', 'qSOFA und NEWS2', 'https://link.springer.com/article/10.1007/s00063-025-01317-1'],
+o2: ['S3-Leitlinie Sauerstoff in der Akuttherapie', 'Fassung von 2021, in Überarbeitung', 'https://register.awmf.org/de/leitlinien/detail/020-021'],
+brand: ['S2k-Leitlinie Thermische Verletzungen, Update 2025', 'Kühlung und Wärmeerhalt', 'https://register.awmf.org/assets/guidelines/044-001l_S2k_Behandlung-thermische-Verletzungen-Erwachsenen_2025-11.pdf'],
+stroke: ['S2e-Leitlinie Ischämischer Schlaganfall', 'Gültig bis Mai 2026, Nachfolge offen', 'https://www.dgn.org/leitlinie/akuttherapie-des-ischamischen-schlaganfalls'],
+spray: ['EMA: Adrenalin-Nasenspray', 'Zulassung', 'https://www.ema.europa.eu/de/medicines/human/EPAR/eurneffy'],
+mp: ['Medizinprodukte-Betreiberverordnung 2025', 'Einweisung, Prüfung, Medizinproduktebuch', 'https://www.gesetze-im-internet.de/mpbetreibv_2025/'],
+stgb: ['Strafgesetzbuch § 115', 'Angriffe auf Hilfeleistende', 'https://www.gesetze-im-internet.de/stgb/__115.html'],
+pep: ['Leitlinie HIV-Postexpositionsprophylaxe', 'Nadelstich, Fassung von 2022', 'https://register.awmf.org/de/leitlinien/detail/055-004'],
+sicht: ['Sichtungs-Konsensus-Konferenzen und Glossar Sichtung', 'Sichtungskategorien, Vorsichtung', 'https://link.springer.com/article/10.1007/s10049-025-01547-y'],
+mtf: ['BBK: Medizinische Task Force', 'Teileinheiten, Fahrzeuge, Stärke. Im Original gelesen', 'https://www.bbk.bund.de/DE/Themen/Gesundheitlicher-Bevoelkerungsschutz/Sanitaetsdienst/MTF/Teileinheiten-Leistungen-Fahrzeuge/teileinheiten-leistungen-fahrzeuge_node.html'],
+bbk: ['BBK: Vorsorgen für Krisen und Katastrophen', 'Vorrat, Sirenen, Warnung. Im Original gelesen', 'https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile'],
+malt: ['Malteser: Einstieg im Katastrophenschutz (Stuttgart)', 'Ausbildungsstufen im Ehrenamt', 'https://www.malteser.de/standorte/stuttgart/katastrophenschutz/dein-einstieg-bei-uns.html'],
+mbz: ['Malteser Bildungszentrum Rheinland', 'Lehrgänge Rettungsdienst und Katastrophenschutz', 'https://www.malteser-bildungszentrum-rheinland.de/hauptmenue/rettungsdienst/ausbildung.html'],
+};
