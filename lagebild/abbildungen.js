@@ -4,6 +4,7 @@ import { ZEICHEN } from './karte.js';
 import { tafel } from './anatomie.js';
 import { folge } from './geraete.js';
 import { zeile } from './text.js';
+import { TYPISCH } from './inhalt/typisch.js';
 
 const svg = (w, h, inhalt, titel) => `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${titel}">${inhalt}</svg>`;
 const unter = (t) => `<figcaption>${t}</figcaption>`;
@@ -33,11 +34,16 @@ const HAUT = [
   ['bein-l-h', 'Linkes Bein hinten', 9, 'M148 136H168L166 226H151Z'], ['bein-r-h', 'Rechtes Bein hinten', 9, 'M192 136H172L174 226H189Z'],
 ];
 
+const fallliste = (el, art, [a, b, c]) => { el.className = 'fallliste'; return TYPISCH[art].map(([n, h, s, m, r]) => `<details><summary><span><strong>${n}</strong><small>${h}</small></span></summary><dl><dt>${a}</dt><dd>${zeile(s)}</dd><dt>${b}</dt><dd>${zeile(m)}</dd><dt>${c}</dt><dd>${zeile(r)}</dd></dl></details>`).join(''); };
+
 const A = {
   weg: () => {
     const s = [['Malteser Grundausbildung', '25 UE', 25], ['Grundausbildung Katastrophenschutz', '16 UE', 16], ['Einsatzsanitäter', 'meist 80 UE und Praktikum', 80], ['Rettungshelfer NRW', '160 Stunden', 160], ['Rettungssanitäter', '520 Stunden', 520]];
     return svg(360, 214, s.map(([n, d, w], i) => { const y = 8 + i * 41; return `${T(0, y + 11, n, 'stark')}${T(360, y + 11, d, 'ende klein')}<path class="spur" d="M0 ${y + 22}H360"/><path class="balken" d="M0 ${y + 22}H${(w / 520 * 360).toFixed(0)}"/>`; }).join(''), 'Ausbildungsstufen im Vergleich nach Umfang') + unter('Umfang der Stufen im Vergleich. Du kannst auf jeder Stufe bleiben.');
   },
+  hundert: () => svg(360, 196, Array.from({ length: 100 }, (_, i) => { const x = 12 + (i % 20) * 17.6, y = 16 + Math.floor(i / 20) * 22; const k = i < 93 ? 'h-klein' : i < 99 ? 'h-mittel' : 'h-ernst'; return `<g class="${k}" transform="translate(${x.toFixed(1)} ${y})"><circle cy="-5" r="3.6"/><path d="M-5 9V4a5 5 0 0 1 10 0V9Z"/></g>`; }).join('') + [['h-klein', '93', 'Erste Hilfe genügt'], ['h-mittel', '6', 'brauchen medizinisches Fachpersonal'], ['h-ernst', '1', 'braucht vielleicht lebensrettende Hilfe']].map(([k, n, t], i) => { const y = 140 + i * 22; return `<g class="${k}"><path d="M4 ${y - 11}h13v13h-13Z"/></g>${T(46, y, n, 'ende stark')}${T(56, y, t)}`; }).join(''), 'Von 100 Versorgten genügt bei 93 Erste Hilfe, 6 brauchen medizinisches Fachpersonal, 1 braucht vielleicht lebensrettende Hilfe') + unter('Gerundet nach einem Musikfestival in Belgien, 2019.'),
+  'typisch-san': (el) => fallliste(el, 'san', ['Was du siehst', 'Was du machst', 'Nachfordern bei']),
+  'typisch-rd': (el) => fallliste(el, 'rd', ['Was du siehst', 'Was du machst', 'Daran denken']),
   staffel: () => svg(360, 176, `<path class="st" d="M0 140H360"/>${[[6, '0'], [36, '112'], [212, 'Ankunft'], [292, 'Abfahrt']].map(([x, t], i) => `<path class="st" d="M${x} 135V145"/>${T(i ? x : 0, 162, t, i ? 'mitte klein' : 'klein')}`).join('')}${T(0, 17, 'Sanitätsdienst', 'stark')}<path class="fl-gelb st" d="M6 24H252V54H6Z"/>${T(16, 44, 'erkennen, 112, versorgen', 'tinte')}${T(360, 79, 'Rettungsdienst', 'stark ende')}<path class="fl st" d="M212 86H360V116H212Z"/>${T(286, 106, 'behandeln, fahren', 'mitte')}<path class="st" stroke-dasharray="4 4" d="M212 54V86M252 54V86"/>${T(204, 74, 'Übergabe', 'ende stark')}`, 'Ablauf: Der Sanitätsdienst versorgt ab der ersten Minute, der Rettungsdienst trifft später ein, übernimmt nach der Übergabe und fährt in die Klinik') + unter('Wie ein Staffellauf: Ihr überlappt euch kurz, dann übernimmt der Rettungsdienst.'),
   sauerstoffweg: () => svg(400, 118, pfeil + [['Luft', '21 % O₂'], ['Atemweg', 'A'], ['Lunge', 'B'], ['Blut', 'C'], ['Zelle', 'braucht O₂']].map(([a, b], i) => { const x = 36 + i * 82; return `<circle class="${i === 4 ? 'fl-gelb' : 'fl'} st" cx="${x}" cy="44" r="31"/>${T(x, 49, a, 'mitte stark')}${T(x, 90, b, 'mitte klein')}${i < 4 ? `<path class="st" marker-end="url(#pf)" d="M${x + 33} 44H${x + 49}"/>` : ''}`; }).join(''), 'Weg des Sauerstoffs von der Luft über Atemweg, Lunge und Blut zur Zelle') + unter('Reißt die Kette an einer Stelle, leidet die Zelle. A, B und C sind genau diese Stellen.'),
   kreislauf: () => svg(360, 250, `${pfeil}

@@ -40,7 +40,7 @@ export const ROLLEN = {
 'neuro-schlaganfall': ['san', 'Erkennen, Uhrzeit festhalten, sofort Notruf. Mehr Zeit gewinnst du nirgends.', 'Rascher Transport in eine Stroke Unit mit Voranmeldung.'],
 'neuro-krampf': ['san', 'Vor Verletzungen schützen, Zeit stoppen, danach Atemweg sichern.', 'Medikamente zum Beenden des Anfalls vorbereiten.'],
 'neuro-zucker': ['san', 'Messen, falls du eingewiesen bist. Wer wach ist und schlucken kann, bekommt Zucker.', 'Glukose in die Vene vorbereiten, wenn Schlucken nicht mehr geht.'],
-'neuro-gift': ['san', 'Dein häufigstes Thema auf Festen. Betrunken ist erst eine Diagnose, wenn anderes ausgeschlossen ist.', 'Mehr Mischvergiftungen in Wohnungen, Gegenmittel über Notarzt oder Notfallsanitäter.'],
+'neuro-gift': ['san', 'Seltener als gedacht, aber heikel. „Nur betrunken“ ist erst eine Diagnose, wenn anderes ausgeschlossen ist.', 'Mehr Mischvergiftungen in Wohnungen, Gegenmittel über Notarzt oder Notfallsanitäter.'],
 'trauma-blutung': ['san', 'Druckverband und Tourniquet musst du beherrschen.', 'Dazu Beckenschlinge, Medikamente und Schockraum.'],
 'trauma-kopf': ['san', 'Prellung oder Notfall? Diese Entscheidung triffst du oft. Im Zweifel nachfordern.', 'Ruhigstellung für den Transport und Wahl einer Klinik mit Neurochirurgie.'],
 'trauma-knochen': ['san', 'Umgeknickt, geprellt, geschnitten: Alltag. Kühlen, schienen, DMS prüfen.', 'Schmerztherapie vor dem Bewegen und Transport.'],
@@ -52,11 +52,13 @@ export const ROLLEN = {
 'spezial-psyche': ['san', 'Raum geben, zuhören, nicht allein lassen. Panik kommt auf Veranstaltungen oft vor.', 'Häufiger schwere Krisen und Todesfälle zu Hause, mit Angehörigen im Raum.'],
 
 'san-ablauf': ['san', 'Genau dein Dienst.', 'Hier heißt es Schicht auf der Wache, die Einsätze kommen über die Leitstelle.'],
+'san-haeufig': ['san', 'Dein Alltag: viele kleine Fälle und dazwischen selten ein großer.', 'Andere Menschen, andere Probleme. Dafür gibt es eine eigene Lektion im Modul Rettungsdienst.'],
 'san-klein': ['san', 'Der größte Teil deiner Arbeit. Du entscheidest mit, wer weiterfeiern kann.', 'Wer 112 gewählt hat, wird häufiger in eine Klinik gebracht.'],
 'betreuung-funk': ['san', 'Du funkst mit deiner Einsatzleitung, nicht mit jedem im Netz.', 'Gespräche mit der Leitstelle und Statusmeldungen vom Fahrzeug.'],
 
 'rd-system': ['rd', 'Es reicht zu wissen, wer nach der Nachforderung kommt. Sonderrechte brauchst du nicht.', 'Dein Arbeitsplatz: Fahrzeuge, Besatzung und Fahren mit Blaulicht.'],
 'rd-geraete': ['san', 'Gilt auch hier: Nutze nur Geräte, in die du eingewiesen bist, und prüfe sie vor dem Dienst.', 'Dasselbe mit mehr Geräten, jede Schicht nach Checkliste.'],
+'rd-haeufig': ['rd', 'Zum Vergleich interessant: So sehen die Einsätze aus, wenn du später weitergehst.', 'Das erwartet dich auf dem Rettungswagen.'],
 'rd-assistenz': ['rd', 'Gehört in der Regel nicht zu deinen Aufgaben. Lies es aus Neugier.', 'Eine Kernaufgabe als Rettungssanitäter.'],
 'rd-transport': ['san', 'Richtig heben und lagern brauchst du sofort. Fahrt und Zielklinik übernimmt der Rettungsdienst.', 'Tragen über Treppen, Sichern im Fahrzeug, Betreuen während der Fahrt.'],
 

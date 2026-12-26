@@ -42,6 +42,55 @@ Sinnvoll nach ABCDE gepackt: Absaugung, Beatmungsbeutel und Tuben; Sauerstoff un
     ],
   },
   {
+    id: 'san-haeufig', titel: 'Die häufigsten Fälle', min: 8,
+    text: `
+Was kommt wirklich auf dich zu? Bei großen Festivals wurde das gezählt. Die Antwort beruhigt: Das meiste ist klein, und fast alle gehen danach zurück aufs Fest.
+
+## Von 100 Menschen, die Hilfe suchen
+
+@@ hundert
+
+Die Verteilung stammt aus der Auswertung eines Musikfestivals in Belgien mit über 12.000 Versorgungen. Etwa eine von hundert Personen kam in die Klinik.
+
+## Was gezählt wurde
+- **Belgien 2019**, 12.451 Versorgungen: Blasen 14 %, Schnitt- und Schürfwunden 12 %, Kopfschmerz 7 %. In die Klinik: 1 %.
+- **Österreich 2011 bis 2017**, 13.759 Versorgungen: Verletzungen 47 %, Alkohol und Drogen 5 %. In die Klinik: 4 %.
+- **England 2022**, 2.828 Personen: Gelenke, Magen-Darm und Blasen je etwa 7 %, Alkohol und Drogen 5 %.
+- **Rock im Park 2025**, 2.433 Hilfeleistungen: Zeckenbisse lagen mit 145 Fällen vorn. In die Klinik: gut 5 %.
+
+Alkohol ist also seltener, als viele denken. Er macht aber mehr Arbeit: Im belgischen Beispiel ging rund jeder fünfte Transport auf Alkohol oder Drogen zurück.
+
+?? Gilt das auch für ein Stadtfest oder Karneval? :: Nur ungefähr. Ein Stadtfest hat mehr ältere und mehr sehr junge Gäste, also mehr Kreislauf, Stürze und Herzprobleme. Bei Karneval und Schützenfest spielt Alkohol eine größere Rolle. Zahlen für Dormagen habe ich nicht gefunden. Frag die Gruppe nach ihrer Erfahrung.
+
+## Zwölf typische Fälle
+Tippe einen Fall an. Die Reihenfolge geht ungefähr von häufig nach selten.
+
+@@ typisch-san
+
+## So läuft fast jeder Fall ab
+1. **Hingehen und schauen**: Ist es sicher? Wie wirkt die Person?
+2. **Vorstellen und fragen**, ob du helfen darfst
+3. **xABCDE**, auch bei Kleinigkeiten in wenigen Sekunden
+4. **Versorgen** und Werte messen
+5. **Entscheiden**: zurück aufs Fest, beobachten oder nachfordern
+6. **Erklären**, wann die Person wiederkommen oder 112 rufen soll
+7. **Dokumentieren**, auffüllen, wieder einsatzbereit melden
+
+Die Entscheidung in Schritt 5 kannst du üben: unter „Üben“ bei **Nachmittag auf dem Stadtfest**.
+
+!! In mehr als neunzig von hundert Fällen genügt Erste Hilfe. Deine Aufgabe ist es, die anderen zu erkennen.`,
+    fragen: [
+      ['Was führt bei den ausgewerteten Festivals die Liste an?', ['Kleine Verletzungen wie Blasen und Schürfwunden'], ['Alkoholvergiftungen', 'Herzinfarkte', 'Knochenbrüche'], 'Alkohol und Drogen lagen in zwei Auswertungen bei etwa 5 Prozent.'],
+      ['Jemand hat eine kleine Schnittwunde, aber zwei Finger sind taub. Was gilt?', ['Verbinden und in die Klinik'], ['Pflaster und zurück aufs Fest', 'Eine Stunde beobachten', 'Finger kräftig massieren'], 'Taubheit spricht für eine Nervenverletzung. Die Größe der Wunde sagt darüber nichts.'],
+      ['Was gehört auch bei einer Kleinigkeit immer dazu?', ['Kurzer Check nach xABCDE', 'Sagen, wann die Person wiederkommen soll'], ['Eine Kopfschmerztablette', 'Ein Rettungswagen zur Sicherheit'], 'So findest du den einen gefährlichen Fall unter vielen harmlosen.'],
+    ],
+    karten: [
+      ['Wie viele von 100 Versorgten kommen bei Festivals in die Klinik?', 'Je nach Veranstaltung etwa 1 bis 5.'],
+      ['Welche drei Beschwerden führten beim Festival in Belgien?', 'Blasen, Schnitt- und Schürfwunden, Kopfschmerz.'],
+      ['Alarmzeichen bei kurzer Ohnmacht', 'Unter Belastung, ohne Vorwarnung, mit Brustschmerz, bei Herzerkrankung oder wenn die Person nicht rasch klar wird.'],
+    ],
+  },
+  {
     id: 'rd-geraete', titel: 'Medizinprodukte und Gerätecheck', min: 7,
     text: `
 Defibrillator, Absaugpumpe, Beatmungsgerät, Spritzenpumpe, aber auch Pflaster und Trage: Alles, was der Behandlung dient, ist ein **Medizinprodukt**. Fehler damit sind selten spektakulär. Meist war ein Akku leer, eine Elektrode abgelaufen oder niemand kannte den Knopf.
@@ -233,6 +282,40 @@ Beides entbindet nicht von Rücksicht. Bei Rot in die Kreuzung nur im Schritttem
       ['§ 35 oder § 38 StVO?', '§ 35: Sonderrechte, selbst abweichen. § 38: Wegerecht, andere müssen Platz machen, nur mit Blaulicht und Martinshorn.'],
       ['NEF', 'Notarzteinsatzfahrzeug. Bringt den Notarzt, transportiert keine Patienten.'],
       ['Hilfsfrist', 'Vorgabe, in welcher Zeit Hilfe eintreffen soll. Je nach Land meist 8 bis 15 Minuten.'],
+    ],
+  },
+  {
+    id: 'rd-haeufig', titel: 'Typische Einsätze im Rettungsdienst', min: 6,
+    text: `
+Filme zeigen Unfälle. Der Alltag sind vor allem Krankheiten, oft bei älteren Menschen und zu Hause.
+
+## Was eine Stadt gezählt hat
+In Aachen wurden 1.935 Einsätze ausgewertet, bei denen ein Rettungswagen **ohne Notarzt** unterwegs war. Dokumentiert waren unter anderem:
+
+| Beschwerde | Anteil |
+| Schmerzen | 29 % |
+| Neurologische Ausfälle | 24 % |
+| Atemnot | 10 % |
+| Enge in der Brust | 4 % |
+| Sehr hoher Blutdruck | 4 % |
+
+Einsätze mit Notarzt und rein psychiatrische Einsätze sind darin nicht enthalten. Die schwersten Fälle fehlen also.
+
+## Acht typische Einsätze
+
+@@ typisch-rd
+
+## Der größte Unterschied zum Sanitätsdienst
+Du kommst in fremde Wohnungen und kennst nur ein Stichwort. Die Menschen sind im Schnitt älter und kränker, und am Ende steht meist ein Transport.
+
+!! Das Stichwort ist eine Vermutung. Was wirklich los ist, findest du vor Ort heraus.`,
+    fragen: [
+      ['Was prägt den Alltag im Rettungsdienst am stärksten?', ['Erkrankungen, oft bei älteren Menschen'], ['Schwere Verkehrsunfälle', 'Brände', 'Geburten'], 'Unfälle gehören dazu, bestimmen aber nicht den Alltag.'],
+      ['Eine ältere Frau ist gestürzt. Welche Frage darfst du nicht vergessen?', ['Warum ist sie gestürzt?', 'Nimmt sie einen Blutverdünner?'], ['Welches Fernsehprogramm lief?', 'Wie alt ist der Teppich?'], 'Hinter einem Sturz kann ein Kreislaufproblem oder Schlaganfall stecken. Blutverdünner machen Blutungen gefährlicher.'],
+    ],
+    karten: [
+      ['Häufigste Beschwerden im Rettungswagen ohne Notarzt (Aachen)', 'Schmerzen 29 %, neurologische Ausfälle 24 %, Atemnot 10 %.'],
+      ['Sturz im Alter: woran denken?', 'Ursache des Sturzes, Blutverdünner, Auskühlung, lange Liegezeit.'],
     ],
   },
   {

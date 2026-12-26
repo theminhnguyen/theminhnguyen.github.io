@@ -1,3 +1,4 @@
+import { STREIFE } from './inhalt/typisch.js';
 import { RHYTHMEN, monitor } from './ekg.js';
 import { abbildungenEinsetzen } from './abbildungen.js';
 import { tafel } from './anatomie.js';
@@ -186,12 +187,37 @@ function anatomie(el, art = 'skelett') {
   tafel(el.querySelector('.abb'), art, { fertig: (gut) => bestwert('anatomie', gut) }).start();
 }
 
+function streife(el) {
+  // Fünf harmlose und fünf ernste Lagen, gemischt
+  const liste = mischen([0, 1].flatMap((w) => mischen(STREIFE.filter((x) => x[1] === w)).slice(0, 5))); let i = 0; const falsch = [];
+  const zeige = () => {
+    if (i >= liste.length) {
+      const n = liste.length - falsch.length; bestwert('streife', n);
+      const zu = falsch.filter((x) => x[1]).length;
+      el.innerHTML = `<h2 tabindex="-1">${n} von ${liste.length} richtig</h2><p>${!falsch.length ? 'Alles richtig eingeschätzt.' : zu ? `${zu === 1 ? 'Ein ernster Fall ist' : `${zu} ernste Fälle sind`} dir entgangen. Im Zweifel lieber einmal zu früh rufen.` : 'Du hast vorsichtig entschieden. Das ist am Anfang der bessere Fehler.'}</p>${falsch.length ? `<h3>Zum Nachlesen</h3><ul>${[...new Map(falsch.map((x) => [x[3], x])).values()].map((x) => `<li><a href="#/lektion/${x[3]}">${x[0]}</a></li>`).join('')}</ul>` : ''}<button type="button" class="knopf">Neuer Nachmittag</button>`;
+      el.querySelector('.knopf').onclick = () => streife(el); el.querySelector('h2').focus({ preventScroll: true }); return;
+    }
+    const f = liste[i];
+    el.innerHTML = `${i ? '' : '<p class="vorspann">Du bist auf Fußstreife. Versorgst du selbst oder rufst du den Rettungsdienst? Ernste Fälle kommen hier viel öfter vor als in Wirklichkeit.</p>'}<p class="zaehler">Fall ${i + 1} von ${liste.length}</p><p class="lagetext" tabindex="-1">${f[0]}</p><div class="antworten">${['Selbst versorgen', 'Rettungsdienst rufen'].map((t, w) => `<button type="button" class="antwort" data-w="${w}">${t}</button>`).join('')}</div><div class="danach" aria-live="polite"></div>`;
+    if (i) el.querySelector('.lagetext').focus({ preventScroll: true });
+    el.querySelector('.antworten').onclick = (e) => {
+      const b = e.target.closest('.antwort'); if (!b || b.disabled) return;
+      const ok = Number(b.dataset.w) === f[1]; if (!ok) falsch.push(f);
+      el.querySelectorAll('.antwort').forEach((x) => { x.disabled = true; if (Number(x.dataset.w) === f[1]) x.classList.add('richtig'); else if (x === b) x.classList.add('falsch'); });
+      const d = el.querySelector('.danach'); d.innerHTML = `<div class="rueck ${ok ? 'gut' : 'schlecht'}"><strong>${ok ? 'Richtig.' : 'Anders entscheiden.'}</strong> ${f[2]}</div><button type="button" class="knopf">${i + 1 < liste.length ? 'Weitergehen' : 'Auswertung'}</button>`;
+      const k = d.querySelector('.knopf'); k.onclick = () => { i++; zeige(); }; k.focus({ preventScroll: true }); k.scrollIntoView({ block: 'nearest' });
+    };
+  };
+  zeige();
+}
+
 function haut(el) {
   el.innerHTML = '<p class="vorspann">Tippe verbrannte Körperteile an und lies die Fläche ab. Gezählt wird ab Grad 2. Ab 10 % ist eine Spezialklinik zu erwägen.</p><figure class="abb" data-abb="neunerregel"></figure>';
   abbildungenEinsetzen(el);
 }
 
 export const TRAINER = {
+  streife: { titel: 'Nachmittag auf dem Stadtfest', text: 'Selbst versorgen oder nachfordern?', start: streife, best: (b) => `${b} von 10` },
   takt: { titel: 'Reanimationstakt', text: '30 zu 2 im richtigen Tempo', start: takt, best: (b) => `${b} % im Zielbereich` },
   ekg: { titel: 'EKG erkennen', text: 'Zehn Rhythmen, schockbar oder nicht', start: ekg, best: (b) => `${b} von 10` },
   sichtung: { titel: 'Vorsichtung', text: 'Zehn Betroffene, vier Möglichkeiten, eine Uhr', start: sichtung, best: (b) => `${b} von 10` },
