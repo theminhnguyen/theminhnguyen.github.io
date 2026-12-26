@@ -465,7 +465,7 @@ Im Zweifel ohne Messgerät und bei wacher Person: Zucker geben. Bei Unterzuckeru
 Die W-Fragen für den Giftnotruf: Wer (Alter, Gewicht), was, wie viel, wann, wie, wie geht es der Person jetzt?
 
 ## Alkohol
-Häufigster Grund für Hilfe bei Festen. Die Gefahr sind nicht Übelkeit und Lallen, sondern:
+Auf großen Festivals nur etwa jeder zwanzigste Fall, bei Karneval oder Schützenfest oft mehr. Die Gefahr sind nicht Übelkeit und Lallen, sondern:
 - Erbrechen bei fehlenden Schutzreflexen
 - Auskühlung, auch im Sommer
 - Unterzuckerung, besonders bei Jugendlichen
